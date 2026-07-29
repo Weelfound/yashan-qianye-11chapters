@@ -2,96 +2,39 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<link rel="manifest" href="manifest.json">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>崖山前夜 · 目录</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:640px;margin:16px auto;padding:16px}
-h1{text-align:center;font-size:30px;color:#b8944a;letter-spacing:4px;margin-bottom:2px;font-weight:400}.sub{text-align:center;color:#666;font-size:13px;margin-bottom:20px}
-.count{text-align:center;color:#555;font-size:13px;margin-bottom:16px}.timeline{padding-left:24px;border-left:2px solid #2a2a2a}
-.chapter{margin-bottom:16px;padding:12px 14px;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:6px;cursor:pointer}.chapter:hover{border-color:#b8944a}
-.chapter .time{font-size:12px;color:#777}.chapter .title{font-size:17px;color:#b8944a;font-weight:600}.chapter .subtitle{font-size:13px;color:#888}
-.chapter .desc{font-size:12px;color:#6a5a4a;margin-top:4px;padding-top:4px;border-top:1px solid #222}
-.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;margin-left:6px;color:#fff;background:#2a5a2a}
-.footer{text-align:center;margin:24px 0;color:#444;font-size:13px}.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:40px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 12px;gap:8px}.nav .bt{color:#b8944a;font-size:13px;cursor:pointer;padding:4px 10px;border:1px solid #3a2a1a;border-radius:4px}.nav .bt:hover{background:#222}.nav .st{flex:1;text-align:right;color:#555;font-size:12px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#c8b88e;font-family:"Noto Serif SC","宋体",serif;min-height:100vh}
+.container{max-width:720px;margin:0 auto;padding:48px 20px}
+h1{font-size:28px;color:#d4a84b;text-align:center;margin-bottom:8px;letter-spacing:4px}
+.sub{text-align:center;color:#8a7e6a;font-size:14px;margin-bottom:40px;line-height:1.8}
+.line{height:1px;background:linear-gradient(90deg,transparent,#d4a84b,transparent);margin-bottom:32px}
+.ch{display:flex;align-items:baseline;padding:14px 16px;border-left:2px solid transparent;text-decoration:none;color:#c8b88e;border-radius:4px;transition:all .2s}
+.ch:hover{border-left-color:#d4a84b;background:rgba(212,168,75,.06)}
+.nm{color:#d4a84b;font-weight:bold;font-size:15px;min-width:32px}
+.tl{flex:1;font-size:16px}
+.tm{color:#6a5e4a;font-size:13px}
+.ft{text-align:center;color:#4a3e2a;font-size:12px;margin-top:40px;line-height:2}
 </style>
 </head>
-<body>
-<div class="nav"><span class="bt" onclick="goHome()">目录</span><span class="st" id="statusBar"></span></div>
-<div id="app">
+<body><div class="container">
 <h1>崖山前夜</h1>
-<div class="sub">穿越者眼中的南宋最后五年</div>
-<div class="count" id="chCount">加载中...</div>
-<div class="timeline" id="tl"></div>
-<div class="footer">— 据实而录 · 不议不论 —</div>
-</div>
-<script>
-var C = [
-{t:"1274·八月",n:"天目山篇",s:"临安·天目山崩",d:"你从一座崩塌的山中醒来。天目山崩——大宋灭亡的先兆。",f:"崖山前夜_天目山篇.html"},
-{t:"1274·八月至十月",n:"鄂州前线",s:"八千残兵对二十万大军",d:"元军突破淮西直逼鄂州。五批求援信全部被贾似道压下。",f:"崖山前夜_鄂州前线.html"},
-{t:"1274·九月",n:"郢州之战",s:"伯颜的声东击西",d:"伯颜正面佯攻被张世杰击退，旱路拖船过藤湖。",f:"崖山前夜_郢州之战.html"},
-{t:"1274·十二月",n:"阳逻堡",s:"王达之死与夏贵失信",d:"阳逻堡血战五天五夜。三千守军死守，援军始终未到。",f:"崖山前夜_阳逻堡.html"},
-{t:"1274·十二月至1275·二月",n:"贾似道出征",s:"十三万人一夜尽溃",d:"贾似道率十三万大军出征——鲁港求和、丁家洲溃败。",f:"崖山前夜_贾似道出征.html"},
-{t:"1275·二月至1276·正月",n:"临安陷落",s:"一座等待陷落的城市",d:"从丁家洲溃败到传国玉玺送出。都城在每个人的脸上消失。",f:"崖山前夜_临安陷落.html"},
-{t:"1276·五月至1279·二月",n:"流亡海上",s:"最后的朝廷在海上",d:"福州登基、蒲寿庚叛变、陆秀夫背负幼帝投海。",f:"崖山前夜_流亡海上.html"},
-{t:"1279·二月初六",n:"崖山海战",s:"十万军民殉海",d:"一场持续一天、终结一个朝代的战役。",f:"崖山前夜_崖山海战.html"},
-{t:"1275·五月",n:"常州屠城",s:"一座城的覆灭",d:"元军攻破常州后屠城三天。临安陷落前最惨烈的一战。",f:"崖山前夜_常州屠城.html"},
-{t:"1277·十二月至1279·十月",n:"文天祥北上",s:"过零丁洋·正气歌",d:"五坡岭被俘、押送大都、途经零丁洋。狱中三年写下《正气歌》。",f:"崖山前夜_文天祥北上.html"},
-{t:"1276·十一月至1277",n:"泉州之变",s:"蒲寿庚与三千宗室之死",d:"犹太商人蒲寿庚闭城不纳，杀宗室三千余人献于元军。",f:"崖山前夜_泉州之变.html"}
-];
-
-function render(){
-  var h = "", n = C.length, i, x;
-  for(i=0;i<n;i++){
-    x = C[i];
-    h += '<div class="chapter" onclick="go('+i+')">';
-    h += '<div class="time">'+x.t+'</div>';
-    h += '<div class="title">'+x.n+'<span class="tag">已完成</span></div>';
-    h += '<div class="subtitle">'+x.s+'</div>';
-    h += '<div class="desc">'+x.d+'</div>';
-    h += '</div>';
-  }
-  document.getElementById("tl").innerHTML = h;
-  document.getElementById("chCount").textContent = "共 "+n+" 章 · 全部已完成";
-}
-function go(i){ window.location.href = C[i].f; }
-function goHome(){ window.location.href = "index_崖山前夜.html"; }
-
-// 书签/存档功能
-function saveBookmark(chapterIndex, sceneIndex){
-  var data = {ch: chapterIndex, sc: sceneIndex, time: Date.now()};
-  localStorage.setItem("yashan_bookmark", JSON.stringify(data));
-  var s = document.getElementById("statusBar");
-  if(s) s.textContent = "已存档";
-  setTimeout(function(){ if(s) s.textContent = ""; }, 2000);
-}
-function loadBookmark(){
-  var raw = localStorage.getItem("yashan_bookmark");
-  if(!raw) return null;
-  try { return JSON.parse(raw); } catch(e) { return null; }
-}
-function clearBookmark(){
-  localStorage.removeItem("yashan_bookmark");
-  var s = document.getElementById("statusBar");
-  if(s) s.textContent = "存档已清除";
-}
-
-// PWA注册
-if("serviceWorker" in navigator){
-  navigator.serviceWorker.register("sw.js").then(function(){
-    console.log("SW注册成功");
-  });
-}
-
-render();
-
-// 如果存在存档，在状态栏显示提示
-var bk = loadBookmark();
-if(bk && bk.ch !== undefined){
-  var s = document.getElementById("statusBar");
-  if(s) s.textContent = "上次读到第"+(bk.ch+1)+"章";
-}
-</script>
-</body></html>
+<div class="sub">南宋覆亡史 · 十一卷</div>
+<div class="line"></div>
+<a class="ch" href="01_天目山篇.html"><span class="nm">01</span><span class="tl">天目山篇</span><span class="tm">1274</span></a>
+<a class="ch" href="02_鄂州前线.html"><span class="nm">02</span><span class="tl">鄂州前线</span><span class="tm">1274</span></a>
+<a class="ch" href="03_郢州之战.html"><span class="nm">03</span><span class="tl">郢州之战</span><span class="tm">1274</span></a>
+<a class="ch" href="04_阳逻堡.html"><span class="nm">04</span><span class="tl">阳逻堡</span><span class="tm">1275</span></a>
+<a class="ch" href="05_贾似道出征.html"><span class="nm">05</span><span class="tl">贾似道出征</span><span class="tm">1275</span></a>
+<a class="ch" href="06_常州屠城.html"><span class="nm">06</span><span class="tl">常州屠城</span><span class="tm">1275</span></a>
+<a class="ch" href="07_临安陷落.html"><span class="nm">07</span><span class="tl">临安陷落</span><span class="tm">1276</span></a>
+<a class="ch" href="08_文天祥北上.html"><span class="nm">08</span><span class="tl">文天祥北上</span><span class="tm">1276-1283</span></a>
+<a class="ch" href="09_泉州之变.html"><span class="nm">09</span><span class="tl">泉州之变</span><span class="tm">1276</span></a>
+<a class="ch" href="10_流亡海上.html"><span class="nm">10</span><span class="tl">流亡海上</span><span class="tm">1276-1278</span></a>
+<a class="ch" href="11_崖山绝唱.html"><span class="nm">11</span><span class="tl">崖山绝唱</span><span class="tm">1279</span></a>
+<div class="line" style="margin-top:32px"></div>
+<div class="ft">基于《宋史》《元史》等史料创作</div>
+</div></body>
+</html>
