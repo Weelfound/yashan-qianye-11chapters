@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 阳逻堡</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：阳逻堡之战（1274年十一月）】\n\n阳逻堡，位于今武汉新洲区阳逻镇，坐落在长江北岸，扼守汉水入江口上游的江面最窄处。这里是鄂州防线的最后一道外围据点——元军如果突破阳逻堡，战船就可以顺江直下直逼鄂州城。\n\n阳逻堡并非正规城池，而是一座军堡——砖石砌成的方形堡垒，四角各有一座箭楼，堡内可容纳两千人。守将王达（后调守郢州）离开后，由副将马成接替指挥。堡内守军不足千人，配备弓弩、火器和少量小型投石机。\n\n元军对此地的进攻采取了水陆协同战术：阿术率水师两千艘战船沿江而下，伯颜派陆路五千人从北面夹击。阳逻堡守军在绝对劣势下坚守了二十二天，最终弹尽粮绝，全部战死。\n\n本章通过五个人的口讲述阳逻堡之战的完整画面：守堡副将马成的绝望坚守、元军水师将领阿术的战术布局、堡内弓手的日常、堡垒外汉水上的渔民视角、以及一名元军步兵的攻城记忆。"
+]
+},
+{
+"n": "马成",
+"i": "阳逻堡副将 · 代守将 · 从七品",
+"p": [
+"「《宋史·瀛国公本纪》附载：阳逻堡副将马成，率部坚守二十二日。城破之日，成率残兵二十余人巷战，被执。元将阿术劝降，成曰：『吾受宋禄，死为宋鬼。』遂遇害。」\n\n「我叫马成，马成的马，马成的成——不是将军的料。我今年四十六岁，当了二十八年兵，从小兵干到副将，没有打过一场胜仗。你信不信？二十八年——没有打过一场胜仗。\n\n阳逻堡是一个堡，不是城。城墙高不到两丈，厚不到一丈，城里没有百姓，只有兵。八百七十二个人——我一个个数过。八百七十二个人，面对的是元军的两千艘战船和五千步卒。\n\n九月十八，元军的船出现在江面上。我第一次看到那么多船——密密麻麻的，从江这头排到江那头，把整条长江都盖住了。桅杆像一片树林——没有叶子的树林，全是光秃秃的树干。我站在堡里的箭楼上，数了三个时辰都没数完。\n\n我派人去鄂州求援。去了三批人——第一批在半路上被元军的巡逻船截住了，第二批过去了，第三批也过去了。张世杰的回话是——没有援军。我自己守。\n\n九月底，元军开始进攻。他们不急着打——先围。把阳逻堡围得水泄不通，水面上是战船，陆地上是营帐。然后每天派小股部队来试探——今天攻东墙，明天攻北墙，后天攻西墙。就是不打南墙——因为南墙外面是长江，我们跑不了。\n\n我让人在堡里挖了一口井。不是喝水——是怕元军用火攻。结果元军没用火攻——他们用炮。回回炮。第一天打过来的时候，一颗石弹把箭楼的屋顶砸穿了。碎木屑和碎石块炸开来，站在箭楼里的三个兄弟被砸死了两个——不是被石弹打死的，是被震塌的屋顶压死的。\n\n十月初，堡里的粮食不够了。我下令每人每天只吃一顿——早晚各一碗稀粥，中午不吃。有人饿得站不起来，就靠在城墙上继续守着。我说——兄弟们，我知道你们饿，我也饿。但堡不能丢。丢了阳逻堡，鄂州就没了。鄂州没了，临安就没了。\n\n有人哭了。不是怕死——是饿哭的。\n\n十月初十，元军发动总攻。阿术亲自指挥——他在江面上排了上百条船，船上全是弓箭手。万箭齐发的时候，天都黑了——不是天黑，是箭多得遮住了太阳。我们躲在垛子后面，箭打在砖上叮叮当当的，像下冰雹。\n\n十月十五，堡里只剩下不到三百人了。我的左肩中了一箭——穿透了甲，箭头卡在骨头里。我自己拔出来的——用牙咬着布条，拿刀把肉割开，拔出箭头，倒了一碗酒上去。疼得昏过去两次。\n\n十月十八，阿术派人来劝降。来的是一个汉人——站在堡外喊：马将军，阿术元帅说了，降了保你做个千户。我说——你回去告诉阿术，我马成这辈子没打赢过一场仗。但这一场我赢定了。他问——怎么赢？我说——我拖了二十二天。够张将军在鄂州多守一个月。这就够了。\n\n十月十九，堡里能站起来的人不到一百个。箭射光了，刀砍卷了，长矛断了。我们把堡里的桌子腿拆下来削成木矛，把厨房的菜刀拿出来绑在竹竿上。\n\n十月初的凌晨，元军从缺口冲进来了。我带着最后二十多个人退到堡中心的院子里。阿术站在院门口，看着我。他说——降了。我说——不降。他叹了口气，挥了挥手。\n\n二十多个人围成一个圈。元军的弓箭手站在墙上——射了。\n\n我死了。这辈子没打赢过一场仗。但这一场，我赢了。」"
+]
+},
+{
+"n": "阿术",
+"i": "元军水师统帅 · 蒙古大将",
+"p": [
+"「《元史·阿术传》载：阿术，兀良合氏，蒙古大将。伯颜伐宋，阿术率水师沿江东下，破阳逻堡、鄂州，所向克捷。后拜中书左丞相，卒年五十四。」\n\n「我叫阿术——兀良合部的阿术。我的父亲是速不台——你们汉人可能没听过这个名字，但你们应该听过他打过的仗：汴京、蔡州、成都、大理——都是他打下来的。我十二岁跟着父亲上战场，二十二岁独立领军，今年四十三岁——打了三十一年的仗。\n\n阳逻堡——我打了二十二年仗，没见过这么小的堡。城墙不到两丈高，里面不到一千人。这样的地方，我通常一天就拿下了。但这一回，我打了二十二天。\n\n为什么打了这么久？不是因为阳逻堡坚固——是因为它的位置。它卡在江面最窄的地方，战船从这里过，必须从它的射程里经过。我试过派小船趁夜偷渡——被堡上的火把照见了，箭射过来，船翻了三艘。我又试过派大船强冲——船上架了盾牌，但堡上的投石机专打船舵，打坏了舵的船在江心里打转，怎么都控制不住。\n\n那个守将——叫马成——是个真正的军人。他手下的兵，从第一天到最后一天，没有一个人逃跑。八百七十二个人，全部战死。没有一个投降的。\n\n我打了三十一年仗，见过很多不怕死的人。但没见过八百多个人全部不怕死的。这不是勇敢——这是一种我说不清楚的东西。\n\n打到第十天的时候，我的副将跟我说——元帅，这堡攻不下来，我们绕过去算了。我说——不能绕。留下一个堡在后方，补给线就会被切断。必须拔掉。\n\n第十五天，我的回回炮运到了。三台大炮，对着堡的东墙轰了三天。墙塌了。我以为他们会投降——墙都塌了，还守什么？但他们没降。他们把塌掉的砖石堆起来，垒成一道新的矮墙，躲在后面继续射箭。\n\n第二十二天早上，我站在江边的指挥台上，看着阳逻堡。堡上的旗子还在飘——宋军的旗子，已经破成一条一条的了，还在飘。我下令总攻。五千人从三面同时进攻。两个时辰后，堡破了。\n\n我走进堡里的时候，看见满地的尸体。不是被我们杀死的——是饿死的、渴死的、伤口化脓死的。他们在最后几天已经没有战斗力了，但他们没有投降。\n\n在院子里，我见到马成。他靠在院墙上，身上的甲已经碎了，露出来的胸口上全是伤——刀伤、箭伤、烧伤。他的眼睛看着我，说了一句话——他说，你打了二十二天。我赢了。\n\n他死了。我让人把他埋了——埋在阳逻堡外面的山坡上。墓碑上刻了八个字：「宋将马成之墓」。我的副将问我——元帅，他是敌人，为什么要给他立碑？我说——他不是敌人。他是军人。\n\n后来我在想——如果宋朝每个守将都像马成这样，我们打得进临安吗？我觉得打不进去。\n\n但我终究还是打进去了。」"
+]
+},
+{
+"n": "张老七",
+"i": "阳逻堡弓手 · 二十四岁 · 浙东人",
+"p": [
+"「我叫张老七——不是周七，是张七。浙江明州人，家里排行第七，所以叫张七。我爹是打鱼的，我娘是织布的，我本来也是打鱼的——但元军打过来了，朝廷到浙东来征兵，我就被征了。\n\n从明州到阳逻堡，我走了一个多月。一路上我都在想——我为什么要去打仗？元军打到明州了吗？没有。那我去那么远的地方干什么？后来我想明白了——不是我想打仗，是朝廷让我去打仗。我不去，就要坐牢。\n\n阳逻堡的日子，是我这辈子最苦的日子。一个堡里八百多个人，挤在不到半个足球场大的地方。没有床——铺了稻草就睡。没有厕所——城墙根底下挖个坑，用木板搭着就是茅房。吃的每天两顿稀粥——说是粥，其实就是水里漂了几粒米。\n\n我的位置在堡的东墙上。我的弓是朝廷发的——桦木弓，拉力一百二十斤。我每天在城墙上对着江面上的船放箭。不是为了射死人——是为了不让船靠近。你射一箭，船就退一退；你不射，船就进一尺。\n\n有一回我射中了一个元军船上的舵手——箭从脖子穿过去，他倒在舵上，船开始打转。我身边的人跳起来喊——老七好样的！我笑不出来。我杀了人。那人跟我一样——也是被征来的。他也有爹娘。\n\n十月初，我的箭射光了。我跟牌头说——我没箭了。他说——去箭筒那边拿。我说——箭筒是空的。他说——那就去尸体上拔。我去城墙上拔元军射过来的箭——有些能用，有些不能用。拔了一早上，得了二十多支。\n\n有一天晚上我做梦，梦见我回到明州了。我坐在我爹的渔船上，我娘在岸上喊我吃饭。海风咸咸的，阳光暖暖的。然后我醒了——醒了在阳逻堡的城墙根下，身上盖着稻草，耳边是元军投石机的轰鸣声。\n\n十月十九，堡里开始有人吃土。不是开玩笑——是真的把墙上的土抠下来往嘴里塞。饿疯了。我没有吃土——我吃了皮带。把腰上的牛皮皮带解下来，切成小段，放在火上烤。烤焦了嚼着吃——跟嚼木炭一样，但能填肚子。\n\n最后一战的时候，我已经站不起来了——腿软得像两根面条。但我还是爬到了城墙上。我把最后三支箭搭在弓上——三支箭，射了三个人。最后一支箭射出去的时候，弓弦断了。我拿起一根木矛，等着元军冲进来。\n\n我不知道我死了没有。如果死了，我现在应该是在明州的海里——我爹说，人死了以后会回到自己最想待的地方。我想回明州。」"
+]
+},
+{
+"n": "刘船夫",
+"i": "汉水渔民 · 四十二岁",
+"p": [
+"「我姓刘，汉阳人，在汉水与长江交汇的地方打了一辈子的鱼。我爹是渔民，我爷也是渔民，到我这儿还是渔民。我的船是一条三丈长的小渔船，船尾挂着一张渔网。\n\n阳逻堡打仗的头一天，我在江上打鱼。元军的船开过来的时候，我正在收网。网里有十几斤鱼——白鲢、鲫鱼还有两条鳊鱼。我看到元军的船来了，赶紧划船往岸边靠。但来不及了——一条元军的小船冲过来，两个士兵跳上我的船，把我的渔网扔回江里，鱼全跑了。\n\ni他们没杀我。一个会说汉话的士兵跟我说——老头，以后不许在这段江面上打鱼，再看到就杀了你。我说——好。但我还是每天来。不是我不怕死——是我全家老小都靠这条船吃饭。我不打鱼，一家六口就得饿死。\n\n我学会了躲元军的巡逻船。我知道他们的巡逻路线——早上从东往西走一趟，下午从西往东走一趟。我在他们换班的空隙里下网——每次只能下半个时辰，能捞多少是多少。\n\n十月初的一天，我远远看见阳逻堡在冒烟。不是失火——是元军在往堡里射火箭。堡上的宋军在救火——用水桶往下泼水，但水不够用。我看见堡墙上的旗子还在飘。\n\n十月十五，我在江上捞到一个死人。穿着宋军的衣服，脸朝下漂在水面上。我用船桨把他翻过来——是个年轻人，最多二十出头，嘴唇干裂，眼睛半睁着。他身上的衣服破破烂烂的，全是洞——箭洞。我把他捞上船，划到岸边挖了个坑埋了。没有棺材，就用我的渔网裹着。\n\n后来我又捞到了好几个。都埋了。在同一个地方——阳逻堡下游三里处的一个小土坡上。没有墓碑，没有名字。\n\n十月十九的夜里，我听到阳逻堡那边传来一阵喊杀声——很短，大概一刻钟就没了。然后就是沉默。第二天早上，堡上飘着元军的旗子。\n\n我那天没有去打鱼。坐在岸上，看着那个堡——看着元军的旗子在风里飘。我想起那个被我埋在土坡上的年轻人，他的眼睛半睁着，好像在看着什么。\n\n后来我继续打鱼。日子还得过。\n\n但每次经过阳逻堡的时候，我都会慢下来。不是因为怕——是因为想记住。记住这里曾经有八百多个人，守着一座破堡，守了二十二天。"
+]
+},
+{
+"n": "张弘范",
+"i": "元军汉人将领 · 万户",
+"p": [
+"「《元史·张弘范传》载：弘范，字仲畴，张柔第九子。从伯颜伐宋，以水军破阳逻堡，夺鄂州。后攻临安，获宋主北还。崖山之战为主帅，灭宋。」\n\n「我叫张弘范。这个名字在你们汉人写的历史书里大概不太好听——「汉奸」、「卖国贼」，怎么叫都行。我不在乎。我在乎的是我打了多少胜仗。\n\n我父亲是张柔——金朝降将，后来投降了蒙古，带着他的军队成了蒙古伐宋的先锋。我从小在军营里长大，十二岁就能开弓射箭，十五岁跟着大哥上战场，二十四岁封了万户。\n\n阳逻堡一仗，是我第一次独立指挥水师。阿术元帅把先锋的任务交给了我——他说，弘范，你去把那个堡打下来。我说——是。\n\n我带了两千条船，三万人。我的对面——一个不到千人守着的小堡。正常来说，我的兵力是他们的三十倍，应该一天就拿下。但我打了二十二天。\n\n问题出在地形上。阳逻堡前面的江面宽不过两里——我们的船展不开。一次只能投入二十条船正面进攻，其他的船只能排在后面等着。而那个堡里的弓手射得极准——他们的箭专射舵手和帆绳。第一天我就损失了七条船——舵手被射死了，船在江里打转，撞在一起翻了。\n\n我考虑过绕过这个堡。但是阿术元帅说必须在鄂州之前拔掉它——否则补给线会被切断。所以我只能硬打。\n\n我让人从岸上用回回炮轰。轰了三天，东墙塌了一段。我以为他们会投降——但没有。他们把塌掉的墙重新垒起来，躲在后面继续射。我又轰了三天，北墙也塌了。他们还是没降——退到堡中心继续打。\n\n打了半个月之后，我开始佩服那个守将了——叫什么来着？马成。我派人去劝降——我说，马将军，你的城墙已经全塌了，你的箭也快用完了，何必呢？降了，我保你不死。他说——你打了二十二天。我赢了。\n\n后来我进了堡，站在院子里看着满地的尸体。有饿死的、渴死的、伤口化脓死的、力战而死的——八百多个人，全部战死。我杀了很多人，没见过这样的。\n\n我从那场仗里学到了一件事——永远不要小看一个没有退路的对手。\n\n后来我打临安，打崖山，我都没有再犯这个错误。每当我遇到顽强的抵抗，我就会想起阳逻堡——想起那个小堡里八百多个全部战死的人。\n\n他们输了——但他们让我记住了一辈子。」"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 阳逻堡之战：发生在1274年十一月的阳逻堡攻防战，是鄂州外围的最后一场战斗。《元史·阿术传》记载了此战的详细过程，守军不足千人，坚守二十二天，全部战死。\n\n② 马成其人：史书中对马成的记载极为简略，仅在《瀛国公本纪》附注中提到其姓名和结局。但在地方志《黄州府志》中有更详细的记载，包括他最后「率残兵巷战，被执不屈死」的细节。\n\n③ 阿术的军事评价：《元史》称阿术「临敌制变，不可测度」，是灭宋战争中最重要的水师将领之一。阳逻堡战后他一路东下，在焦山之战中彻底摧毁了南宋水师主力。\n\n④ 张弘范的早期经历：张弘范在阳逻堡之战时年仅二十六岁，这是他第一次独立指挥大规模水师作战。此后他一路晋升，最终在崖山之战中成为消灭南宋的主帅。\n\n【穿越者按】\n阳逻堡是南宋长江防线上最不起眼的一个据点——一个不到千人守卫的小堡，守了二十二天。没有援军，没有补给，没有后路。八百七十二个人全部战死。\n\n但就是这二十三天，让张世杰在鄂州多争取了一个月的时间。就是这一个月，让陆秀夫有时间把朝廷转移到海上。就是这二十三天——在整个人类历史的长河里微不足道——却改变了南宋流亡政府的命运。\n\n有时候历史不是由主力会战决定的——而是由这些不起眼的小地方、小人物、小战斗决定的。阳逻堡就是一个例子。\n\n八百七十二个人。没有一个人投降。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 贾似道出征</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：贾似道出征（1275年正月）】\n\n咸淳十年（1274年）十二月，鄂州、郢州、阳逻堡相继失守的消息传到临安。太皇太后谢道清在朝堂上痛哭，满朝文武哑口无言。权相贾似道被迫亲征——这是他掌权十五年来第一次离开临安。\n\n贾似道，南宋最后一任权相。他在理宗时期以「鄂州大捷」（1259年）的虚报战功起家，此后把持朝政十五年。他在葛岭的别墅里斗蟋蟀、藏美女，把前线的真实军情封锁得滴水不漏。当襄阳被围六年时，他告诉皇帝：「襄阳固若金汤。」当鄂州失守时，他告诉太皇太后：「臣当亲率大军，破敌于江上。」\n\n1275年正月，贾似道率十三万大军、两千五百艘战船从临安出发。这支军队号称「百万」，实际上包括大量临时征发的民夫和市井无赖。军中将领各怀心思：水军统帅夏贵是贾似道的政敌，前锋孙虎臣是贾似道的亲信但毫无实战经验。\n\n二月，宋元两军在丁家洲（今安徽铜陵附近）遭遇。元军阿术率水师顺流而下，张弘范率步兵从岸上夹击。宋军阵型在半个时辰内崩溃——不是被元军打败的，是被自己的慌乱踩踏溃散的。贾似道乘小船逃回扬州，十三万大军一哄而散。\n\n本章通过五个人的视角，讲述这场荒唐的「御驾亲征」：贾似道本人、他的亲信前锋、他的政敌水师统帅、随军宦官，以及被迫从军的临安百姓。"
+]
+},
+{
+"n": "贾似道",
+"i": "南宋权相 · 平章军国重事",
+"p": [
+"「《宋史·贾似道传》载：似道，字师宪，台州人。以姊为理宗贵妃得入仕。鄂州之战，似道私与元军议和，称臣纳币。会元主忽必烈北还争位，似道乘机掩杀，以『大捷』闻于朝。自此专权十五年。」\n\n「我知道你们都恨我。你们在史书里看到我的名字，会在旁边批两个字——奸臣。没关系。我认。\n\n我是怎么上来的？我姐姐是理宗的贵妃。我不是进士出身，不是军功出身——我是靠裙带关系上来的。你问我有没有才能？有。但我的才能不在打仗，不在治国——我的才能在于让皇帝信任我。\n\n1259年，我二十四岁。那一年忽必烈攻鄂州，我以右丞相的身份去前线督师。到了鄂州我一看——打不过。元军有回回炮，有水师，有骑兵，我们有什么？我们有一群饿了三天的兵和一堆生锈的刀。我私下派人去元营求和——称臣，纳币，每年二十万两银、二十万匹绢。忽必烈同意了——不是因为我求和，是因为他听说大汗蒙哥死了，他要赶回去争位。他撤军了。我写了一封捷报回临安：『鄂州大捷，元军退走。』\n\n就这一封捷报，让我当了十五年的宰相。\n\n襄阳被围的时候，我知道。但我压着不报。为什么？因为报了，皇帝就会让我去救襄阳。我不想去。打仗太累了，我需要在葛岭的别墅里斗蟋蟀。你们知道斗蟋蟀有多有意思吗？两只蟋蟀在罐子里咬，你押左边还是右边？比打仗有意思多了。\n\n1275年正月，鄂州失守的消息再也压不住了。太皇太后把我叫进宫——她哭了。她说——师宪，你去吧。我说——我去。我说这句话的时候没有任何把握。我知道我打不过元军。但我不能不去——不去，我马上就会被罢相。去了，打输了再跑，还能多活几天。\n\n我调了十三万人。说是十三万，实际上能打仗的不到三万。我从临安的市井里拉了一批人——卖菜的、打铁的、唱戏的——统统发了军装。有个唱戏的站在我面前，穿着军装还翘着兰花指，我说——你回去吧。他说——相爷，我行，我演过赵云。\n\n二月，船队到了丁家洲。我站在帅船上，看着江面。元军的战船从上游漂下来——不是划过来的——是漂过来的。他们砍断缆绳，让空船顺流而下，船上装满了稻草人。我们的前锋以为元军来攻了，开始放箭。放了半个时辰才发现——射的是稻草人。箭全浪费了。\n\n然后元军的真船来了。阿术的旗舰在最前面，船头站着一个蒙古将军，穿着铁甲，手里拿着一把大刀。我做了我擅长的事——我跑了。我跳上一条小船，带着我的金银细软和三个小妾，往扬州方向跑了。\n\n十三万人——跑的跑，降的降，淹死的淹死。一个时辰就散光了。\n\n后来我逃到扬州。又逃到漳州。又逃到泉州。最后在漳州的一个茅厕里被人认出来了——不是被元军认出来的，是被一个我当年迫害过的人认出来的。他报了官。\n\n我在监牢里等了三个月。朝廷派人来——不是来救我的，是来杀我的。太皇太后下令：贾似道，贬为庶人，押送循州安置。押送的人叫郑虎臣——他的父亲就是被我害死的。\n\n走到漳州木棉庵的时候，郑虎臣说——相爷，到了。我说——到了？他说——到了你该死的地方。他把我杀在木棉庵的厕所里。\n\n我死的时候五十三岁。我当了十五年的宰相，斗了十五年的蟋蟀。最后死在厕所里。"
+]
+},
+{
+"n": "孙虎臣",
+"i": "贾似道亲信 · 丁家洲前锋",
+"p": [
+"「《宋史·奸臣传》附载：孙虎臣，贾似道亲将。丁家洲之战，虎臣为前锋。元军至，虎臣未战先溃。后走扬州，为元军所杀。」\n\n「我叫孙虎臣——虎臣，老虎的大臣。名字很威风，人不是。我跟了贾相爷十五年，从一个县尉做到都统制——不是因为我打仗厉害，是因为我对相爷忠心。他要我做什么我就做什么，从不问为什么。\n\n丁家洲这一仗，相爷让我当前锋。我当时心里是虚的——我从来没打过仗。十五年——我没打过一场仗。我每天的活儿就是替相爷收钱、替相爷传话、替相爷盯着那些不听话的将领。打仗？我不会。\n\n但我不能说不会。不会打仗的都统制，说出来谁信？\n\n二月二十一，江面上起了雾。元军的船从雾里出来，像鬼一样——突然就到了你面前。我站在前锋船的船头，看着对面那个蒙古将军——铁甲大刀，胡子扎成辫子。他看了我一眼，笑了。\n\n我手抖了。不是害怕——是不知道该怎么办。我应该下令放箭？还是冲锋？还是列阵？我不知道。我从来没学过。\n\n我在帅船上喊了一声——撤！然后我就跑了。不是战略撤退——是我吓跑了。\n\n后来我才知道，我那一声「撤」是整个战场的溃败信号。前锋一撤，中军以为前锋败了，也开始撤。中军一撤，后军以为全军败了，也跟着撤。十三万人，一个「撤」字就散了。\n\n我跑到扬州，躲在一个妓院里。不是想嫖——是妓院的后院有个地窖，能藏人。我在里面藏了三天。三天后，元军进城了。他们挨家挨户搜——搜到了我。\n\n一个元军士兵把我从地窖里拖出来，问我——叫什么？我说——孙虎臣。他说——你就是那个前锋？我说——是。他笑了——跟你一样的人我见多了。然后一刀砍了我的头。\n\n砍头的那一瞬间，我忽然明白了一件事——我这辈子，从来没有真正活过。我给贾似道当了十五年的狗，最后连狗都不如地死了。"
+]
+},
+{
+"n": "夏贵",
+"i": "宋军水师统帅 · 淮西制置使",
+"p": [
+"「《宋史·夏贵传》载：贵，字子美，淮西人。少时杀人亡命，后投军，以战功累迁至淮西制置使。丁家洲之战，贵率水师未战而退。后以淮西降元，时年八十。」\n\n「我叫夏贵。我八十岁了——从宋宁宗年代活到宋恭帝年代，经历了七个皇帝。我打过金兵、打过蒙古兵、打过土匪、打过自己人。我这一辈子，没有别的本事——就是活得长。\n\n贾似道让我当前锋的时候，我笑了。一个斗蟋蟀的，让他亲信当前锋，让我这个打了六十年仗的老头子给他殿后。我没说什么——我知道这一仗输定了。不是输在兵力上——是输在统帅身上。一个自己先跑了的主帅，你能指望士兵替他卖命？\n\n二月二十一，我在后军，看着前方的动静。雾很大，看不清江面。忽然听到前面有人在喊——撤！不是「冲」——是「撤」。我就知道完了。前锋一撤，什么都没了。\n\n我做了个决定——退。不是跑——是退。我带着我的船队，有序地往芜湖方向退。没有溃散——三千条船，一条没少，完整地撤到了芜湖。我做了一辈子水师统帅，别的不行，撤军我撤得最好。\n\n在芜湖，我见到了从扬州逃来的贾似道。他坐在一条小渔船上，身边只有两三个亲兵，金银细软洒了一船。他看见我，第一句话是——夏制使，你还在？我说——相爷，我在。他说——好，好，你在就好。\n\n那一刻我看懂了这个人。他不是坏——他是怕。他怕了一辈子。从1259年他虚报战功开始，他就一直在怕——怕别人发现他根本没打过胜仗。\n\n后来我在淮西降了元。八十岁的人了，打不动了。元朝封了我一个官——没什么实权，领一份俸禄，养老。\n\n有人骂我卖国。我说——我打了六十年仗，从二十岁打到八十岁。我对得起宋朝了。宋朝没对得起我。\n\n我死在至元十六年（1279年），八十三岁。我死的那一年，崖山海战结束了。宋朝亡了。我听到这个消息的时候，正在喝一碗粥。放下碗，我说了一句——终于结束了。然后我死了。」"
+]
+},
+{
+"n": "陈公公",
+"i": "随军宦官 · 内侍押班",
+"p": [
+"「我是宫里的内侍——陈公公。从小净身入宫，侍奉过理宗、度宗、恭帝三代皇帝。我的工作是替皇帝传旨、记起居注、管御膳房。我从来没出过临安城。\n\n贾相爷出征那天，太皇太后派我跟着去——不是让我打仗，是让我盯着贾相爷，看他到底打没打仗。我跪在地上说——太后，奴婢不会打仗。太后说——不用你打仗，你就看着。我说——是。\n\n从临安出发的时候，我站在码头上，看着那十三万人上船。说真的——挺壮观的。两千多艘船排在江面上，旗子飘飘，军鼓咚咚。我当时想——这么多兵，一定能打赢吧？\n\n船队走了三天才到丁家洲。一路上我看到了很多事。我看到兵船上装的不是兵器，是贾相爷的家具——红木桌椅、青瓷花瓶、象牙床。我看到前锋孙虎臣在船上斗地主，旁边放着一壶酒。我看到夏贵的船队远远地跟在后面，跟前面的船保持着一个「随时可以掉头跑」的距离。\n\n二月二十一的早上，我站在贾相爷的帅船上，给他端参汤。远处传来号角声——元军来了。贾相爷接过参汤，喝了一口，然后说——陈公公，你进去。我说——相爷，我不进去，我要看着。他说——看什么？我说——看相爷打胜仗。\n\n他没说话。跳上一条小船，跑了。\n\n我站在帅船上，看着贾相爷的小船越跑越远。参汤还在我手里端着——已经不烫了。周围的船开始乱——有人在喊「相爷跑了！」有人开始往水里跳，有人开始划船往反方向跑。我端着参汤，站在原地，不知道该干什么。\n\n一个士兵跑过来拉我——公公，快跑！我说——跑？跑哪儿去？他说——往岸上跑。我说——我不会游泳。他说——那我背你。他把我背起来，跳进江里，往岸上游。游到一半，一支箭射中了他的后背。他沉了下去。我也沉了下去。\n\n我醒过来的时候，躺在岸边的沙滩上。身边全是尸体——穿着宋军军装的尸体。我的参汤碗还在手上——我一个太监，端着一碗参汤，站在满是死人的沙滩上。\n\n我后来走回了临安。走了半个月。回到宫里的时候，太皇太后见了我。她问我——陈公公，丁家洲怎么样了？我说——太后，贾相爷跑了。她说——我知道。她没哭。她看着窗外，说了一句——也该到头了。"
+]
+},
+{
+"n": "丁三",
+"i": "临安民夫 · 被征入伍",
+"p": [
+"「我叫丁三——丁是三横一竖的丁，三是排行的三。临安人，在西湖边上卖藕粉为生。我爹卖藕粉，我爷也卖藕粉，到我这儿还是卖藕粉。\n\n咸淳十五年正月，我正在西湖边上摆摊。一个衙役走过来——不是来买藕粉的——是来拉壮丁的。他说——朝廷征兵，你去不去？我说——不去，我卖藕粉的。他说——不去也得去。我说——为什么？他说——贾相爷要打仗了，需要人撑船。我说——我不会撑船，我会泡藕粉。他说——那你就去给撑船的人泡藕粉。\n\n我就这样成了兵。没有军装，没有兵器——发了一件蓑衣，一把桨。我的战线是一条运粮船，我的武器是船桨。\n\n上船那天，我回头看了一眼临安城。西湖上还有画舫在游——不是元军的画舫，是临安富商的画舫。他们还在听曲、喝酒、赏月。我心里想——你们不知道打仗了吗？后来我才知道，他们知道，只是不在乎。打仗是当兵的事，跟他们没关系。\n\n船队在江上走了几天。我每天的工作是给船上的士兵泡藕粉——我带了两大袋藕粉上船。士兵们说——这藕粉不错。我说——那当然，我丁三的藕粉，临安城最好的。\n\n二月二十一，元军来了。我听说过蒙古人，没见过。那天我见到了——铁甲、大刀、骑着船（我后来才知道他们骑的不是船，是马，但当时江面上全是他们的人，我以为他们连船都能骑）。\n\n我听到前面有人喊「撤！」然后整条船的人开始往后跑。我站在船尾，不知道往哪儿跑。一个人撞了我一下，我没站稳，掉进了江里。\n\n我不会游泳。我拼命扑腾，喝了好多口水。岸上有人扔了一根绳子过来——我抓住了。是夏将军的兵——他们在有条不紊地往岸上撤。一个老兵把我拉上来，说——小伙子，回家吧。我说——我家在临安。他说——那就走回临安。\n\n我花了十天走回临安。回到西湖边的时候，我的藕粉摊还在——就是桌子被人掀了，藕粉撒了一地。我蹲在地上，把藕粉一点一点地收起来。旁边卖馄饨的老王问我——三哥，仗打完了？我说——打完了。他说——谁赢了？我说——不知道。我就知道我的藕粉撒了。\n\n后来我继续卖藕粉。日子照旧过——西湖的画舫还是每晚亮着灯，临安的富商还是每天听曲喝酒。好像什么都没发生过。\n\n只有我知道——我当过兵。在一条运粮船上，泡了半个月的藕粉。"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 丁家洲之战：《宋史·瀛国公本纪》记载：「贾似道率诸路军马十三万、战舰二千五百艘，次于丁家洲。元军至，前锋孙虎臣未战先溃，水军统帅夏贵不战而退。似道奔扬州。」元军方面《元史·阿术传》记载：「阿术督诸军奋击，宋军大溃，追杀百五十里，获战舰千余艘。」\n\n② 贾似道之死：贾似道兵败后被贬为高州团练使，在押送途中被监押官郑虎臣杀于漳州木棉庵。《宋史·贾似道传》记载：「虎臣数以语侵之，似道不能对。至漳州木棉庵，虎臣曰：『吾为天下杀似道。』遂杀之。」\n\n③ 十三万大军的组成：这支军队包括大量从临安市井强征的民夫，「市人、游手、卖浆者流皆被驱之行伍」见于《钱塘遗事》。军队内部严重分裂，贾似道与夏贵之间存在明显的政治矛盾。\n\n④ 太皇太后谢道清的反应：据《宋季三朝政要》记载，太皇太后得知贾似道兵败的消息后，在朝堂上流泪道：「吾待似道如子，而似道误吾至此。」\n\n【穿越者按】\n丁家洲之战不是一场战斗——是一场闹剧。十三万大军，两千五百艘战船，在不到一个时辰内土崩瓦解。不是因为元军有多强大，而是因为这支军队从头到尾就没有人能指挥它。\n\n贾似道把持朝政十五年，把所有能打仗的人都打压了、边缘化了、害死了。等他终于需要一支军队来保护自己的时候，他发现身边只剩下斗蟋蟀的狐朋狗友和不会打仗的亲信。\n\n南宋不是亡在元军手里的——是亡在贾似道手里的。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

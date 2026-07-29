@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 文天祥北上</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：文天祥北上（1276年—1283年）】\n\n文天祥——南宋右丞相、状元出身的抗元领袖。他在临安陷落前奉命赴元营谈判被扣留，逃脱后组织义军继续抗元。1278年十二月在五坡岭被俘，次年被押送大都。\n\n元朝想尽一切办法劝降他——忽必烈亲自出面、原南宋降臣轮番游说、他的女儿也被带来以亲情打动。文天祥软硬不吃，被关押三年。\n\n至元十九年十二月初九（1283年1月9日），文天祥在大都柴市口被处斩。临刑前向南方拜了三拜，从容就义，时年四十七岁。\n\n他的《过零丁洋》和《正气歌》成为千古名篇。他在衣带中留下的绝笔是——『孔曰成仁，孟曰取义。惟其义尽，所以仁至。读圣贤书，所学何事？而今而后，庶几无愧。』"
+]
+},
+{
+"n": "文天祥",
+"i": "南宋丞相 · 千古正气",
+"p": [
+"我叫文天祥。江西吉州人，二十岁中状元。那时候我骑着马游街，临安万人空巷。我以为是天下太平的时候。\n\n后来天下不太平了。贾似道误国、元军南下、临安陷落。我从一个状元变成了宰相——不是太平宰相，是要亡国的宰相。\n\n奉命赴元营谈判的时候，我就没打算活着回来。伯颜把我扣下，我跑了。跑得不容易——躲在山里、藏在船上、假扮成乞丐。路上写了一首诗——『人生自古谁无死，留取丹心照汗青。』\n\n我逃到南方，组织义军。打了几仗，终究打不过。不是因为我不够拼命——是宋朝已经烂到了根上。\n\n五坡岭被俘之后，我被押到大都。元朝给我好吃好喝，劝我投降。忽必烈亲自来了——他坐在我面前，问我——文先生，你想不想当宰相？我说——我想当宋的宰相，可惜宋朝亡了。他说——那就当元的宰相。我说——我不能当。\n\n他看着我，沉默了很久。然后问——你到底想要什么？我说——我要死。\n\n我坐了三年牢。狱中写了《正气歌》——『天地有正气，杂然赋流形。下则为河岳，上则为日星。』我告诉自己要撑住——不是撑给元朝看，是撑给天下人看。只要有一个宋朝的人不降，宋朝就没有彻底亡。\n\n1283年腊月，我被押往柴市口。路上看到了大都的街市——很多人在看。我听到有人说——是文丞相。还有人说——他为什么不降？\n\n我跪下来，面向南方——那是临安的方向。我拜了三拜。\n\n刽子手问——文丞相，还有什么话要说？我说——好了，动手吧。\n\n刀落下来。我看到了光——不是刀光，是阳光。冬天的太阳，低低的，斜斜的，照在柴市口的石板上。\n\n我死了。四十七岁。衣带里有我最后的字——『孔曰成仁，孟曰取义。惟其义尽，所以仁至。读圣贤书，所学何事？而今而后，庶几无愧。』"
+]
+},
+{
+"n": "忽必烈",
+"i": "元世祖 · 亲自劝降的君王",
+"p": [
+"我是忽必烈——大元皇帝，蒙古大汗。我见过很多投降的人——金朝的皇帝、大理的国王、南宋的太后。但我没有见过文天祥这样的人。\n\n他坐在牢里三年。我去看过他——想看看这个人到底是什么样子。他比我想象的矮、瘦，穿着一件破旧的袍子，头发虽然乱，但梳得整整齐齐。\n\n我说——文先生，你好。他说——陛下好。\n\n我问他——你为什么不肯降？南宋已经亡了。你的皇帝已经死了。你的太后已经在我这里了。你一个人撑什么？\n\n他说——陛下，不是你灭了大宋。是大宋自己亡的。但正因为大宋亡了，才需要有一个人来告诉后人——大宋亡得不丢人。\n\n我说——你活下来，可以写书、可以教书。他说——活下来的人，说的话没有人信。只有死了的人——他们的话才是真的。\n\n我沉默了。我理解了。他不是在跟我作对——他是在跟历史作对。他要让一千年后的人看到——宋朝有一个叫文天祥的人，宁死不屈。\n\n我站起来。我说——你是难得的人才。可惜你是宋人。他说——谢谢陛下。\n\n我走的时候，回头看了一眼。他端端正正地坐在草垫上，像一尊雕像。我忍不住想——如果他是我的臣子就好了。但他不是。\n\n我批准了他的死刑。不是杀他——是成全他。"
+]
+},
+{
+"n": "王积翁",
+"i": "南宋降臣 · 劝降文天祥者",
+"p": [
+"我叫王积翁。以前是宋朝的官——礼部尚书。后来降了元。元朝让我去劝文天祥——同朝为官过，我们算是老熟人。\n\n我去大牢看他。牢里很黑，只有一盏油灯。他坐在灯下，眼睛闭着，嘴里念念有词——在背《论语》。\n\n我说——文丞相，我是王积翁。他睁开眼睛看了看我——王尚书？你来干什么？\n\n我说——来劝你。他说——劝我什么？我说——降了吧。忽必烈敬你是个英雄，只要你点头，宰相的位置就是你的。\n\n他笑了笑。他的笑让我很难受——不是嘲笑，是一种很宽容的笑，像是在原谅我做了一件蠢事。他说——王尚书，你降了，我不怪你。每个人都有自己的选择。但我不能降。\n\n我说——为什么？南宋已经没了。他指着自己的胸口——南宋在这里还在。只要有一个人记得，就没有亡。\n\n我张嘴想说什么，但发现什么都说不出来。他看着我——王尚书，你走吧。回去告诉忽必烈——文天祥只求一死。\n\n我走出大牢，天光大亮。我站在门口，不知道为什么哭了起来。后来有人告诉我，我那天哭得像个孩子。\n\n是啊。我降了。我没有骨气。但文天祥有。"
+]
+},
+{
+"n": "刘叔祯",
+"i": "刽子手 · 行刑者",
+"p": [
+"我叫刘叔祯。大都不出名的一个刽子手。我砍过很多人的头——盗贼、叛军、罪犯。但文天祥——是我砍过的最后一个人。\n\n行刑那天，柴市口挤满了人。大都的百姓都来了——不是来看热闹的，是来送他的。元军维持秩序，但人太多了，挤得水泄不通。\n\n他跪下来。穿着那身破旧的袍子——没有穿囚服。他转头看了看人群——说了一句——不要哭。\n\n他面朝南方——那不是跪的方向，但他跪向了南方。他拜了三拜。\n\n我举起了刀。他回头看了一下——不是看我的刀，是看着天。他问——现在是什么时辰？有人回答——午时三刻。他点了点头说——好。\n\n我砍了下去。我的刀很快——他几乎没有感觉到痛。但我看到他嘴巴在动——他说了三个字。我凑近了听——他说的是——谢陛下。\n\n不是我。是谢忽必烈。他谢忽必烈成全了他。\n\n我从地上捧起他的头，用白布包好。他的眼睛是睁着的——看着南方，看着临安的方向。"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n① 文天祥生平：文天祥（1236—1283），吉州庐陵人，宝祐四年（1256年）状元。历任刑部郎官、知州、右丞相兼枢密使。1278年在五坡岭被俘。\n② 狱中创作：文天祥被囚大都3年，创作了大量诗文。《正气歌》写于1281年夏，是他生平最重要的作品。\n③ 就义：至元十九年十二月初九（1283年1月9日），文天祥在大都柴市口就义。临刑前从容不迫，向南再拜。\n④ 衣带绝笔：文天祥在衣带中留下的绝笔「孔曰成仁，孟曰取义」数语，成为中华民族气节的象征。\n【穿越者按】\n文天祥的死，不是南宋的句号——它是南宋的感叹号。他在临安陷落七年后才死，在崖山覆灭四年后才死。他用七年的时间告诉世界——不是所有的人都会在乱世中低头。\n\n宋朝的最后一个宰相、最后一个状元、最后一个硬骨头——文天祥。他死了，大宋才真正结束。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

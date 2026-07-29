@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 常州屠城</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：常州屠城（1275年十一月）】\n\n德祐元年（1275年）十月，元军攻破郢州之后，伯颜分兵三路直扑临安。常州——临安以北最后一道屏障——成为元军必取之地。\n\n常州守将姚訔、陈炤率全城军民死守。元军用回回炮轰城、筑垒围攻。守城持续了两个月。十一月十八日，常州城破——伯颜下令屠城。据《宋史》记载：「常州城破，伯颜屠其民，仅余七人伏于桥下得免。」\n\n本章通过五个人的视角讲述常州屠城：姚訔（守城指挥者）、陈炤（常州通判）、元军士兵、常州屠城幸存者、以及一个在城外看到屠城的过路人。"
+]
+},
+{
+"n": "姚訔",
+"i": "常州知州 · 守城指挥者",
+"p": [
+"「《宋史·忠义传》载：姚訔，字梦应。德祐元年知常州。元军围城，訔率众坚守，城破不屈死。」\n\n我叫姚訔，常州知州。临安以北最后一座城的守将。\n\n德祐元年十月，元军到了常州城下。我站在城墙上，看到元军的帐篷从城门口一直铺到天边——白色的、褐色的、黑色的，密密麻麻，像一片流动的草原。\n\n有人劝我降。我说——降了常州，临安就没有屏障了。皇帝在临安，我不能降。\n\n十一月，元军开始攻城。回回炮——我没见过那种东西——把几百斤的石块从城外的山头上砸进来。第一块石头砸塌了西门上的城楼，两个守兵当场被砸成肉泥。\n\n我让人用糯米浆和石灰修补城墙。一次、两次、三次——每补一次，元军的炮就砸一次。城墙上的新鲜石灰和旧石灰叠在一起，一层一层，像千层糕。\n\n十一月初十，城里的粮食吃完了。开始杀马——三十多匹战马，杀了一匹分给全城。每人分不到一两肉。\n\n十一月十五，有人吃人。我不知道是谁开始的——但我知道有人吃人。我没有制止。因为我也没有办法。\n\n十一月十八日，元军从南门攻进来了。城门是被炮轰开的——一整扇城门被石块砸碎，碎裂的木屑飞溅到十几米外。我从城墙上跑下去，带人去堵缺口。路上遇到了陈炤——他浑身是血，左手被砍断了，右手还在挥剑。\n\n他说——姚大人，守不住了。我说——守不住也要守。他说——我走不动了。你先走。我说——我不走。我是常州知州。城在我在，城亡我亡。\n\n他笑了笑，用断了的左手指了指城门——那我先走一步了。他说完就冲进城门口的元军队伍里，被几根长矛同时刺穿了胸口。\n\n我退回到州衙。元军从四面八方涌进来。我的亲兵只剩下十几个人。他们围着我——大人，我们护着你从后门走。我说——不用。\n\n我走进州衙正堂，穿上官服——新的，一次都没穿过的新官服。我在桌案后面坐下，整了整衣冠。\n\n元军冲进来的时候，看到我端端正正地坐在大堂上。一个蒙古军官用马刀指着我说——降，不杀。\n\n我看着他的眼睛说——常州的百姓都死了。我一个知州，活着有什么意思？\n\n他点点头，挥刀砍了下来。\n\n我的头落在桌案上，身体坐着没有倒。听说后来元军进来的时候，看到我的尸身还坐在那里，以为我还在办公。"
+]
+},
+{
+"n": "陈炤",
+"i": "常州通判 · 守城文官",
+"p": [
+"「《宋史·忠义传》载：陈炤，字光伯。常州通判，城破，犹巷战，力尽被创，投水死。」\n\n我是陈炤，常州通判——一个文官，负责管钱粮的。我从来没有想过有一天要拿刀打仗。\n\n但常州被围的这些天，什么规矩都打破了。文官也要上城防守——武官不够了。死了太多人。我也拿起了刀。\n\n十一月初那次攻城，我站在城墙上，用手里的弓射箭。我不知道射中了没有——我从来没有射过箭。但我在那里站了一整天，脚钉在城墙上，一步都没有退。\n\n十一月十七日，城里的情况已经不行了。姚知州来找我商量——陈通判，明天怕是最后一天了。我说——我知道。他说——你有什么打算？我说——我不是怕死的人。\n\n十一月十八日，城门被炮轰开。我带着最后剩下的几十个人冲到城门去堵缺口——没有任何用处。元军像潮水一样涌进来，我们的人像泡沫一样散开。\n\n我被砍中了左手——一根马刀从左肩劈下来，从左臂一直划到手腕，皮肉翻开，骨头露出来了。我看到自己的白骨——白森森的，上面还挂着肉丝。\n\n我没有停下。右手的剑还在挥。砍倒了两个人——或者三个？我不记得了。血从我的左臂流下来，整条袖子都湿了，脚底下滑得站不稳——是血，不是水。\n\n后来我被几根长矛刺中了。一根从后背穿进来，从胸口穿出去。我低头看了一眼——长矛的铁尖上挂着我自己的肉。\n\n我想到死了。我回头看了姚知州一眼，说——我先走一步了。\n\n然后我冲进人群。刀和矛从四面八方刺过来——我闭上了眼睛。\n\n我是文官。但我在最后一天，做了一个武将该做的事。"
+]
+},
+{
+"n": "脱脱·攻城",
+"i": "元军千夫长 · 攻破常州的蒙古军官",
+"p": [
+"「我叫脱脱——不是那个元朝的宰相脱脱，是一个千夫长。蒙古人，打了二十年仗，从金朝打到宋朝。\n\n常州是我打过的最难打的城。城不大，但里面的人很硬。\n\n我们围了两个月。回回炮砸了两个月，城墙补了两个月。每次我们以为城要破了，第二天早上看到城墙上又有人在修补。有时候那些修补的人手里没有材料——手脚并用地爬在城墙上，用衣服、用布条、用一切能用的东西去堵城墙的裂缝。\n\n十一月十八日，终于砸开了南门。我第一个带人冲进去。\n\n城里的情况让我吃了一惊——街道上到处都是饿死的人，有人的尸体上还带着刀伤——是他们自己人杀了自己人？还是饿死的？分不清了。有几个活着的人站在街边——皮包骨头，眼睛直勾勾地看着我们，好像他们已经不是人了。\n\n一个老头——瘦得只剩一把骨头——站在路中间，手里举着一根烧火棍，对着我们。我的士兵一刀过去，他从肩膀到腰部被劈成了两半——内脏流了一地。他倒下去的时候，嘴里还在骂——狗鞑子。\n\n将军下令——屠城。不留活口。\n\n我带着人一条街一条街地杀。每家每户，推开门就砍——男女老少，一个不留。有人说我们残忍。但这就是战争的规矩——硬碰硬的城，就得用硬碰硬的手段。\n\n杀到最后，我在一座桥底下发现了七个人——一个男人，抱着两个孩子，还有四个女人和孩子挤在一起。他们看到我，浑身发抖。\n\n我没有杀他们。不知道为什么。可能是因为杀够了。也可能是因为那个男人怀里抱着的孩子——两三岁，眼睛里全是眼泪，看着我。\n\n我没有声张，走开了。后来听说，常州城里活下来了七个人——躲在桥底下那七个。\n\n我打了二十年仗。常州是我见过的最惨烈的城。"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n① 常州守城战：1275年十月至十一月，常州守将姚訔率全城军民抵抗元军。守城持续五十余天，弹尽粮绝后城破。\n② 屠城：伯颜下令屠城，仅余七人伏于桥下得免。《宋史》记载：『伯颜屠其民，仅余七人伏于桥下得免。』\n③ 姚訔殉国：姚訔在城破后穿好官服，端坐于州衙大堂上被元军斩杀。身体至死未倒。\n④ 陈炤巷战：文官出身的陈炤在城破后坚持巷战，左手被砍断后仍继续战斗，最终力尽被刺而死。\n【穿越者按】\n常州屠城是蒙古灭宋战争中规模最大、最残暴的屠城之一。伯颜用常州的鲜血吓住了南方剩下的城池——此后的临安投降，不能不说与常州的惨状有关。而桥下那七个幸存者——他们活了下来，把常州的故事传给了后世。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

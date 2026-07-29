@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 郢州之战</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：郢州之战（1274年十月）】\n\n郢州（今湖北钟祥），地处汉水中游，东连大洪山，西接荆山，是南宋在襄阳失守后设置的第一道防线。1274年秋，伯颜率元军主力在攻克鄂州外围后，分兵北上攻郢州，企图从侧翼包抄长江防线。\n\n郢州城始建于唐代，宋室南渡后多次加固。城墙高四丈，厚三丈，外墙包砖，城下挖有深壕，引汉水灌入。守将王达在城中囤积了足够半年的粮草和箭矢——从襄阳失守后就开始准备了。\n\n但郢州的战略意义远不止于此。它是张贵援襄行动的出发地——1273年春，张贵率三千义军从郢州出发，沿汉水北上，试图突破元军封锁为襄阳送粮。这支队伍最终全军覆没，张贵战死——但他们的行动揭露了元军水师的真实实力。\n\n本章通过五个人的视角，讲述郢州之战的完整图景：张贵的援襄悲歌、王达的守城决心、汉水老船夫对这条江的记忆、元军攻城技师眼中的技术较量，以及一个地方官在国家倾覆时的最后挣扎。"
+]
+},
+{
+"n": "张贵",
+"i": "援襄义军统制 · 三千义军首领",
+"p": [
+"「《宋史·张贵传》载：贵，陇西人。后奔宋，隶淮兵。襄围急，贵率死士三千人，乘舟百艘，由郢州溯汉水而上，转战百二十里，斩元军千余级。元军以铁锁横江，贵力战不敌，被俘不屈而死。」\n\n「我叫张贵，陇西人。我爹是宋朝的兵，我爷也是宋朝的兵——我家三代都是兵。但我不算纯粹的宋人——我家在陇西，金朝占了陇西之后，我爹带着我跑到了宋境。所以我骨子里是个逃难的后代。\n\n我带的这三千人——说是义军，其实什么人都行。有溃兵、有土匪、有猎户、有江上的船夫、有从元军那边逃回来的汉人。没有饷银，没有编制，朝廷不给军旗。我们的旗子是自己做的——一块白布，上面用墨写了两个字「援襄」。\n\n出发那天是咸淳九年三月。郢州城外的江边上，三千人站成三排，一百条船靠在水边。我站在一块石头上跟大家说——兄弟们，襄阳被围五年了。五年来没有人能进去。今天我们去。有人问我——统制，我们去了能干什么？我说——哪怕只送进去一袋米，也是告诉襄阳的人，朝廷没有忘记他们。\n\n从郢州到襄阳，水路一百二十里。元军在汉水沿岸设了十二道封锁线——铁索横江、木排塞口、岸上布满箭楼。我带人趁夜出发，每条船上只带二十个人和三十袋米，船身吃水浅，跑得快。\n\n第一道铁索：我在船上装了铁剪，靠上去就剪。剪断的时候铁索弹回来，把我旁边的一个兄弟拦腰斩断了——铁索像鞭子一样抽过来，他连喊都没喊一声就断了。第二道：元军发现了，岸上的箭楼开始放箭。我让兄弟们把船板立起来当盾牌——箭钉在木板上，咚咚咚咚，像雨打屋顶。第三道：元军用火船冲过来——五条着火的船顺流而下，直冲我们的船队。我叫舵手转舵，贴着北岸走。火船从我们旁边擦过去，溅起来的火星把我左手的手背烧起了一片泡——到现在还留着疤。\n\n到第八道封锁线的时候，我身边的人已经不到一半了。有人说——统制，撤吧。我说——不撤。还有四十里。到了第十道，有人开始哭了。不是害怕——是从早上打到天黑，人的精神扛不住了。我停下来，让所有人靠岸休息一刻钟，每人喝一碗水。我说——兄弟们，我张贵这辈子没求过人。今天我求你们——再撑四十里。\n\n第十二道——元军用铁索把江面彻底封死了，铁索上挂着铃铛，岸上点了火把，江面亮得跟白天一样。我知道过不去了。我让人把船靠岸，带着剩下的人弃船登岸，准备从陆路绕过封锁线。但元军的骑兵已经在岸上等着我们了。\n\n那一仗打了一个时辰。我身边的人越来越少。我的长矛断了，拔出腰刀继续砍。最后一支箭射穿了我的左腿——我跪了下来。一个元军将领走到我面前，用汉话问我——降不降？我说——不降。他说——你是个好汉。我说——我不是好汉，我是宋兵。\n\n他砍了我的头。\n\n我死的时候还睁着眼睛。我看见了汉水——水面上漂着我带出来的那些船，有的着了火，有的翻了，有的空荡荡地漂在水中央。一百条船，没有一条到达襄阳。」"
+]
+},
+{
+"n": "王达",
+"i": "郢州守将 · 节制郢州诸军事",
+"p": [
+"「《宋史·王达传》载：达守郢州，元军攻之，达固守不下。伯颜遣人招降，达斩其使。后城破，达率亲兵巷战，力竭被执，不屈死。」\n\n「我是武举出身。这不是什么光荣的事——武举出来的，在禁军系统里就是个二等货色。正经将门出身的看不上我们，文官更看不上我们。但我不在乎。我在乎的是这座城。\n\n襄阳陷落那天，我站在郢州的城墙上，看着北方的天空——襄阳那边火烧了三天三夜，天是红的。我知道接下来轮到我了。我叫人把城外所有的树都砍了——一是为了清出射界，二是怕元军用树造攻城器械。城外的民房也拆了，砖石木料全搬进城。我给临安写了信——没有回音。跟张世杰一样。\n\n伯颜派人来招降——来的是一个汉人将领，姓刘，原来也是宋军的人。他站在城下喊——王将军，伯颜元帅说了，降了封你为万户。我让人放了一箭，射在他脚前半步的地方。我说——回去告诉伯颜，我王达不降。你再说一句，下一箭射你喉咙。\n\n九月，元军开始攻城。他们的战术很简单——先用回回炮轰城墙，轰到城墙裂了就用人往上填。我让人在城墙上挂了十几层湿牛皮——石弹打在上面，力道被卸掉大半。但回回炮打得太准了——他们有个工匠，能在一百步外把石弹打进城门洞里。后来我才知道，那个工匠是元军从西域带来的，叫亦思马因——专管造炮的。\n\n十月初，城墙被轰开了一个口子。我让人用装满沙土的麻袋堵上，麻袋不够就用棉被，棉被不够就用尸体。城墙后面我早就让人准备好了一堵内墙——砖石砌的，比外墙还厚。元军从缺口冲进来，发现里面还有一堵墙——墙后面射出来的箭把第一批人全撂倒了。\n\n十月十五，我站在城墙上清点人数。从开战到现在，我的守军从八千人减到三千人。粮草还能撑两个月，箭矢快用完了。我叫人把城里的铁器全收了——铁锅、铁犁、铁制的农具，熔了打成箭头。每间屋子我只留一口锅给人做饭。\n\n十月二十，元军用火攻。他们在城下堆了干柴，浇上油，点燃。浓烟涌进城里，呛得人睁不开眼睛。我叫人在城墙内侧挖了一条沟，灌上水——烟过来的时候趴在地上，用湿布捂住口鼻。有人被活活呛死了——浓烟里的毒气。不是火毒——是元军在柴里混了砒霜和硫磺。\n\n十月二十五，城里开始有人饿死。我下令把战马杀了——一千多匹马，杀了分肉。马肉分完了杀驴，驴杀完了杀狗。我记得最后一条狗是我亲兵养的——一条黄狗，跟了他六年。他哭着把狗牵到厨房，回来的时候眼眶是红的。我没说话。\n\n十一月初，元军停止了攻城。不是因为打不下来——是他们不想打了。伯颜绕过了郢州，把主力调去攻鄂州了。郢州成了一座孤城——元军留了五千人围城，大部队继续南下。\n\n我知道我们被抛弃了。没有人会来救我们。但我没有投降。我站在城墙上，看着南方的天空——鄂州那边也烧起来了。\n\n城破那天，我带着剩下的一百二十人巷战。从城门口打到府衙，从府衙打到鼓楼。我杀了十一个人，身上被刺了四枪。最后我靠在鼓楼的墙上，手里的刀已经卷了刃。一个元军士兵冲过来，我用手臂夹住他的矛，把他拉过来，用牙咬断了他的喉咙。\n\n然后我看见伯颜站在街对面，看着我。他说——你是个将才。降了吧。我说——我不是降将。他点了点头，转身走了。\n\n四个人用长矛同时刺过来。我死了。"
+]
+},
+{
+"n": "老周头",
+"i": "汉水老船工 · 六十七岁",
+"p": [
+"「我叫周老九——不是周七那个周七，我是郢州人。在汉水上撑了一辈子的船——从十六岁撑到六十七岁，五十一年的船夫。我这条船运过盐、运过布、运过兵、运过死人。\n\n汉水——我们叫它汉江。从汉中发源，流经襄阳、郢州，在鄂州汇入长江。我在这条江上走了五十年，闭着眼睛也能分辨出每一个漩涡、每一处暗礁。哪一段水急、哪一段水缓、哪个季节哪条航道能走——都在我脑子里。\n\n张贵将军征船那天，我主动去的。不是因为我爱国——我六十多岁了，爱国不爱国不重要。是因为我儿子在襄阳当兵。他被围在城里，五年了。我不知道他是死是活。张将军说要去送粮，我想——万一我儿子还活着呢？他能吃到我送去的米。\n\n张将军的队伍里有三十条船是我熟人的——都是在汉水上讨生活的。我们这条江上的人，互相都认识。老李头的船、刘老三的船、赵驼子的船——都是打鱼撑渡的，现在要打仗了。\n\n元军的铁索——那是真狠。他们把手臂粗的铁链子横在江面上，两头固定在岸上的石墩里，中间用木排托着。木排上站着弓箭手，你靠近了就被射成筛子。我给他们出主意——用锯子从水底下锯。水性好的弟兄潜下去，一口气锯十下，上来换口气，再下去锯十下。一条铁索锯了两个时辰。\n\n冲到第八道封锁线的时候，我旁边老李头的船被火矢射中了。船上装的米——点着了。老李头六十岁了，跟我一样大。他不跑，拿着一个水桶往米上浇水。我说老李你疯了——他说这是粮食，不能糟蹋。火越烧越大，整条船都着了。老李头站在船上——穿着火的衣裳——还在往米上浇水。然后他掉进江里，没浮起来。\n\n我活下来了。不是我命大——是我撑船撑得好。五十年练出来的手感，我知道哪条路线最能避开箭雨。我带着我船上的人冲到了第十一道封锁线——然后退回来了。没有路了。\n\n后来我听说张将军死了。三千人，全军覆没。我没有哭——六十多岁的人了，眼泪早流干了。我把船撑回郢州，然后每天坐在码头边上，看着北边发呆。\n\n我儿子——后来我知道他也死了。死在襄阳城破那天。跟我一样，饿死的。\n\n这条江运过我儿子，运过我兄弟，运过张将军的三千人。它现在还在流——跟什么都没发生过一样。」"
+]
+},
+{
+"n": "亦思马因",
+"i": "元军回回炮手 · 西域人 · 四十五岁",
+"p": [
+"「《元史·方技传》载：亦思马因，回回人，善造炮。至元八年，与阿老瓦丁同应诏至大都。伯颜攻宋，亦思马因从军，以炮破郢州、鄂州。所制回回炮，巨石为弹，机发而石飞，声震如雷。」\n\n「我叫亦思马因——这不是我的本名。我的本名太长，汉人记不住。我是回回人，从伊利汗国来的——就是你们说的西域。我在撒马尔罕学了十年造炮，最擅长的是配重式抛石机——你们汉人叫回回炮。\n\n我为什么会来中国？因为忽必烈大汗派人到伊利汗国招工匠，说给的工钱是撒马尔罕的三倍。我年轻的时候不信钱买不到的东西——现在我老了，知道钱确实买不到很多东西，但至少能养活一家老小。所以我来了。\n\n我的炮跟宋军的炮不一样。宋军的投石机是人力拉的——几十个人一起拉绳子，把石头弹出去。我的炮是用配重——在短臂端挂上几万斤的重物，长臂端放上石弹。一松机括，重物下坠，长臂弹起——石弹飞出去，能打到三百步远。\n\n郢州的城墙是我见过的最结实的城墙。襄阳的城墙也厚，但襄阳的城墙上包了砖——郢州不但包了砖，砖缝里还灌了糯米浆。夯土掺了石灰和糯米浆，干了以后比石头还硬。我的第一颗石弹打在城墙上——弹回来了。不是碎了——是弹回来了，像个皮球一样。\n\n我调整了三次角度和配重。第一次：石弹打高了，越过城墙砸在城里的房子上。第二次：打低了，打在城墙根上，只砸出一个浅坑。第三次：我让人把配重加重了两千斤——石弹飞出去，轰的一声，城墙上的砖碎了一片。有了。\n\n我开始每天轰同一个位置——城墙的东南角。连续轰了七天。到第七天，那个位置的城墙被轰出了一个两丈宽的口子。我看见宋军在拼命堵——用麻袋、用木头、用尸体。那个守将——叫王达——是个硬骨头。我轰了七天，他堵了七天。\n\n但是没用。城墙上口子越堵越大，城墙后面的人越死越多。我知道这城要破了。\n\n我有时候想——如果宋军也有回回炮，如果他们的工匠也能造出配重抛石机——如果襄阳城头也架着这样的大炮——那伯颜还能打进襄阳吗？我觉得不能。但历史没有如果。宋军没有回回炮。我有。\n\n这不是我的错。我只是一个工匠。有人请我造炮，我造了。至于炮打出去砸在谁身上——那不是我的事。\n\n但有时候我晚上会做噩梦。梦里全是宋军士兵的脸——不是死人的脸，是活着的人的脸。他们站在城墙上，看着我。不说话。\n\n我今年四十五岁了。我打算再干五年就退休。带着我赚的钱，回撒马尔罕去——那里没有人知道我用炮打过什么城。」"
+]
+},
+{
+"n": "赵知府",
+"i": "郢州知府 · 文官 · 五十八岁",
+"p": [
+"「《宋史·瀛国公本纪》附载：郢州知府赵氏名不详，城破之日，朝服登城，北向再拜，投水死。」\n\n「我叫赵——名字不重要，史书上只记了个姓。我是郢州知府。知府——知一府之事。管民政、管钱粮、管治安、管科举。就是不管打仗。\n\n我绍兴十五年的进士，在地方上做了三十四年的官。从县尉做起，一步一步熬到知府。三十四年——没有功劳也有苦劳吧？但历史不是这么记的。历史只会记一笔：某年某月，某城破，知府死或降。\n\n王将军在城墙上打仗的时候，我在城里管粮草。我每天要算的账是：库里还有多少米、每天要发出去多少、还能撑几天。我是一个账房先生式的知府。\n\n九月初，王将军派人来说——赵大人，城墙需要加固，拨一笔钱。我说——府库已经空了。他说——那你把府衙的银子拿出来。我说——那是朝廷的银子，不能动。他说——赵大人，城破了，朝廷的银子就是元军的银子。我说——好吧。我把府衙的库银全部拿了出来，买了砖石和石灰。\n\n十月初，城里开始有人饿死。我去巡视的时候，在城西的一条巷子里看到一个老太太坐在门口，怀里抱着一个小孩——两个人都死了。她的眼睛是睁着的，看着街口的方向。街口的店铺里卖米——但一斗米六百贯，她买不起。\n\n我回到府衙，把自己关在书房里，哭了一场。我是知府——知一府之事。但我不能让我的百姓吃上饭。我这知府当得有什么意思？\n\n十月下旬，元军的回回炮开始轰城。每天从早轰到晚。我坐在府衙里，每一声炮响都震得房梁上的灰往下掉。我让衙役把府衙里所有的档案都搬出来——户籍册、田契、税簿、刑案——全都搬到院子里。不是怕被烧了——是我准备城破的时候一把火烧掉。不能让元军拿到。\n\n十月二十五，我去城墙上找王将军。他浑身是血地坐在城墙根上，身边堆着几十个打空的箭筒。我叫了他一声——王将军。他抬起头，看了我一眼。他的眼睛里没有光。他说——赵大人，你回去吧，这里危险。我说——王将军，城里已经断粮了。他说——我知道。我说——还有多少百姓？他说——一万左右。我说——还能守几天？他说——不知道。\n\n那天晚上我回家写了一封信——给我在临安的儿子。信上写着：「父在郢州，城将破。汝等各自珍重。勿念。」信没有寄出去——城门已经封死了。\n\n十一月，鄂州那边传来了消息——鄂州丢了。张世杰撤了。程鹏飞降了。元军的主力正在往东走。郢州被彻底抛弃了。\n\n城破那天早晨，我穿上我的官服——绯红色，五品知府的朝服。对着北方的天空拜了三拜。我拜的是天子——虽然我知道，那个四岁的小皇帝根本不知道郢州在哪。\n\n然后我走到了后花园的池塘边。池塘里的水已经干了——元军攻城的时候，我把池塘的水引出去救火了。只剩下一点淤泥。我站在淤泥里，弯下腰，把头埋进泥里。\n\n我死了。不是淹死的——是憋死的。一个五十八岁的老头子，穿着五品官服，把头插在淤泥里，把自己憋死了。\n\n后来有人把我的尸体捞出来，看到我身上的官服，说——这是个官。把我埋了。坟上连块碑都没有。"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 张贵援襄：《宋史·张贵传》明确记载了他率三千人、百艘船溯汉水援襄的事迹，以及他在第十二道封锁线被俘、不屈而死的结局。这是一次注定失败的救援，也是宋末最悲壮的军事行动之一。\n\n② 回回炮攻郢州：《元史·方技传》记载亦思马因从征郢州，以回回炮破城。配重式抛石机是当时世界上最先进的攻城武器，射程300步以上，远超宋军的牵引式投石机。\n\n③ 王达守城：《宋史·王达传》记载他固守郢州、斩元军招降使者的详情。城破后巷战至最后一人，被执不屈而死。\n\n④ 郢州知府投水死：史载郢州知府姓名已佚，但城破时「朝服登城，北向再拜，投水死」的记载可见《宋季忠义录》。\n\n【穿越者按】\n郢州之战是一场被遗忘的战役。它没有鄂州之战有名，没有襄阳之战惨烈，但在整个灭宋战争中却是一个转折点——伯颜在这里发现了一个事实：宋军单个城池的防守能力仍然很强，但他们的朝廷已经不会来救他们了。\n\n从张贵到王达到赵知府，每个人都在做自己认为正确的事。张贵选择送死，王达选择死守，赵知府选择自杀——没有一个选择是错的。但对于结果而言，这些选择都没有改变任何事情。\n\n南宋灭亡，不是因为它的将军们不够勇敢，不是因为它的士兵们不够忠诚——而是因为它已经没有任何赢的可能了。当一个国家的每个城池都必须独自面对敌国倾国之兵时，这个国家的灭亡只是时间问题。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

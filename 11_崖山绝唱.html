@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 崖山绝唱</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：崖山绝唱（1279年二月）】\n\n祥兴二年（1279年）正月，元将张弘范率水军抵达崖山。南宋流亡朝廷在崖山驻跸已逾半年——张世杰将一千余艘战船用铁索相连，在海上构筑了一个水上堡垒。\n\n二月初六，元军发起总攻。张弘范用火攻破阵——烧毁宋军战船数百艘。宋军溃败——陆秀夫负幼帝赵昺投海殉国，后宫、官员、将士随之跳海者数以万计。张世杰突围后收残部至海陵山，遇飓风溺死。\n\n据《宋史》记载：『越七日，尸浮海上者十余万人。』——崖山海面上漂满了南宋军民的尸体。\n\n本章通过五个人的视角讲述崖山最后一战：赵昺（六岁皇帝的最后一天）、陆秀夫投海前夜、张弘范（攻灭南宋的元军汉人将领）、杨太后（赵昺的生母）、以及一个幸存的宋军水兵。"
+]
+},
+{
+"n": "赵昺",
+"i": "宋幼帝 · 崖山之最后一日",
+"p": [
+"「《宋史·瀛国公本纪》附卫王传载：祥兴二年二月，张弘范袭崖山。陆秀夫走帝舟，以舟多贯索，不得进，乃负帝投海死。后宫及诸臣多从死者。」\n\n「我叫赵昺。哥哥死后，陆先生让我当皇帝。六岁。当了九个月的皇帝——在海上，在崖山。\n\n崖山有山，有海，有风。风很大——大到有时候我站不稳。陆先生说——陛下，你不用站。坐着就好。\n\n二月初五那天晚上，外面很吵。陆先生没有睡觉，坐在我旁边。我说——陆先生，外面在干什么？他说——在打仗。我说——我们赢了吗？他看着我的眼睛，没有说话。过了一会儿，他说——陛下，明天你要跟我去一个地方。\n\n我说——去哪儿？他说——去找哥哥。哥哥在海里。我说——我也要去海里？他说——是的。\n\n二月初六。早晨。我听到外面有声音——不是风的声音，是人喊的声音。很多人在喊。有火——我看到了火光，从北面烧过来的。黑色的烟把天都盖住了。\n\n陆先生走进来。他穿了一身新衣服——不是官服，是一身干净的白衣服。他把我抱起来——他平时不抱我，平时他让我自己走。今天他抱我了。\n\n他抱着我走到崖边。海下面全是船——烧着的船、沉下去的船。海上漂着很多人——有的人还在动，有的人不动了。\n\n他说——陛下，闭上眼睛。我没有闭。我说——我想看看。他说——没什么好看的。我说——我想看看大宋最后的样子。\n\n他哭了。他没有哭出声音——眼泪掉下来，滴在我的手上。\n\n我抱紧他的脖子。我说——陆先生，我不怕。他说——陛下勇敢。我说——哥哥在等我。他说——是，陛下。你哥哥在等你。\n\n他跳了下去。水很冷。我听到水进了他的鼻子和嘴巴——咕嘟咕嘟——然后他不动了。\n\n我也没有动。水进到我的眼睛、鼻子、嘴巴里——咸的，苦的。我想——原来死是这样的。\n\n我六岁。陆先生四十四岁。大宋三百一十九年。全部沉在了崖山前面的海里。」"
+]
+},
+{
+"n": "陆秀夫·投海",
+"i": "左丞相 · 负帝赴海的最后时刻",
+"p": [
+"「我的名字叫陆秀夫。崖山之战前夜，我写了一封信——不是给谁的信，是留给历史的信。我写的是——『臣秀夫谨奏：自临安失守以来，臣拥二帝漂泊海上，二年于兹。今崖山危急，恐不能免。臣当以一死报国，以存大宋之体面。陛下年幼，臣负之同行。』\n\n写完这封信，我把杨太后请来。她坐在我面前，脸上没有表情——她已经哭不出声了。我说——太后，明日之战恐难幸免。臣斗胆问一句——太后有何打算？\n\n她说——陆先生，你有你的打算，我也有我的。你不用担心我。你把皇帝带走——他是赵家的人，不能落在元人手里。\n\n我说——是。\n\n那天晚上，我去了张世杰的船上。他说——明天你带着皇帝上大船，我在外面挡着。我说——挡不住的。他说——我知道。但我总要挡一挡。\n\n我们喝了一壶酒。他说——我本来不是宋人。我说——我知道。他说——大宋收留了我。我说——大宋收留了很多人。\n\n结束了。我们没喝完那壶酒。\n\n二月初六早晨。雾很大。我看到元军的船从雾里冲出来——第一排是火船，烧着熊熊的火，直往我们的船阵撞来。铁索连着我们的船——一艘烧起来，旁边的也烧起来。火势从北到南，像一条火龙沿着船阵蔓延。\n\n士兵们跳进海里——海水里全是火——着火的帆布漂在水面上，把海烧成了一片火海。\n\n我去接皇帝。他坐在营帐里，穿戴整齐。他说——陆先生，我能跟着你吗？我说——能。他伸出了手。\n\n我背着他走到崖山最高处。风很大，把他的头发吹得往后飘。\n\n我说——陛下，你要跟哥哥团聚了。他说——哥哥在等我，对不对？我说——对。\n\n我跳了。海水灌进我的嘴里——但我没有灌水。我是睁着眼睛跳下去的——我想看着崖山，看着大宋最后一眼。\n\n水里的尸体很多——有的穿着军服，有的穿着宫装，有的什么都没穿。我掉在一个漂浮的尸体堆里，感觉到了他们的手——冰凉的手，紧紧地抓着彼此。\n\n皇帝的头发漂在水面上——黑黑的，像一块绸缎。我把他抱在怀里，往下沉。\n\n沉下去的时候，我看到了光——阳光从海面上透下来，晃晃的，像镀了金的丝。我想起了临安的西湖——阳光照在湖面上，也是这样晃晃的。\n\n大宋亡了。我尽了臣子的本分。」"
+]
+},
+{
+"n": "张弘范",
+"i": "元军统帅 · 灭宋的汉人将领",
+"p": [
+"「《元史·张弘范传》载：弘范，字仲畴，张柔第九子。宋降，弘范以善战著称。至元十六年，弘范率水军袭崖山，宋主赴海死。弘范为铭曰：『镇国大将军张弘范灭宋于此。』」\n\n「我叫张弘范。灭掉南宋最后一支军队的元军统帅。\n\n我是汉人。我爹是汉人——金朝的大将。到了我这里，是元朝的大将。身份这个东西，看你跟谁走。\n\n崖山之战前，我给张世杰写了一封信——劝他投降。我说——张将军，南京（汴梁）已失，临安已降。你守着一个小皇帝在海上，能守多久？不如降了，保命要紧。\n\n他没有回信。\n\n我站在崖山对面的山上，看到了他的船阵——一千多艘船用铁索连在一起。我笑了——这是赤壁之战曹阿瞒的老把戏。火攻就能破。\n\n二月初六，我动了。火船排在最前面——用易燃的茅草和油脂堆满，点燃后顺风冲向宋军船阵。风很大——二月的南风，把火船直直地送进了他们的阵眼。\n\n第一个船烧起来的时候，我看到一个宋军士兵跳进水里——他身上的盔甲太重了，沉下去就没有再浮起来。第二个、第三个——烧着的帆布从天上掉下来，落在每一个地方。\n\n张世杰的阵乱了。铁索变成了一根导火索——火沿着铁索燃烧，把一千多艘船一艘接一艘地点着。我站在高处的旗舰上，看着整片海烧成一片。\n\n然后我看到了崖山最高的那块岩石上——站着一个人，穿着一身白衣服，背上背着一个小人——一个穿龙袍的小人。\n\n我放下望远镜。我知道那是什么。\n\n那人跳了下去。没有犹豫，没有停顿——就像走下一个台阶，走进了海里。白衣服在海水里漂了一下，然后就不见了。\n\n我让人在崖山的石壁上刻了一行字——『镇国大将军张弘范灭宋于此』。\n\n后来有个读书人路过这里，在下面添了一行字——『宋之亡也，非亡于元，亡于汉人耳』。\n\n我看到了。没有让人擦掉。\n\n他说的对。」"
+]
+},
+{
+"n": "杨太后",
+"i": "幼帝生母 · 崖山殉国",
+"p": [
+"「《宋史·后妃传》载：杨太后，端宗、卫王之母。崖山败，太后闻帝崩，抚膺大恸曰：『我忍死间关至此者，正为赵氏一块肉耳。今无望矣！』遂赴海死。」\n\n「我叫杨氏。史书上叫我杨太后——不是因为我是太后，是因为我的儿子当了皇帝。\n\n我有两个儿子——老大赵昰，九岁死了。老二赵昺，六岁——也要死了。\n\n崖山之战前夜，陆秀夫来找我。他说——太后，明天可能撑不住了。我说——皇帝怎么办？他说——臣会带着他。\n\n我看着陆秀夫的脸——他瘦得不行了，眼窝都凹进去了。两年海上漂泊，他比我老得快。我说——陆先生，你带着皇帝走吧。我不用你管。\n\n他说——太后呢？我说——天下都没有了，哪里还有什么太后。\n\n二月初六。我站在船舱里，听着外面的声音——火烧船的声音、人喊救命的声音。宫女们跪在地上哭。我说——别哭了。哭有什么用。\n\n一个人冲进来——是一个小太监，他说——太后，陆丞相背着皇帝跳海了。\n\n我走到甲板上。海面上全是火。我看到了——远处的崖山顶上，一个穿白衣服的人背着一个穿黄衣服的小人，站在最高的地方。然后他们不见了。\n\n我没有哭。我哭过太多次了——从临安出来的时候哭过，端宗死的时候哭过。我已经没有眼泪了。\n\n我回到船舱里，写了一封信——给我大儿子的丈夫——没有寄出去的信。然后我走上了甲板，跳进了海里。\n\n水很冷。裙子的布料吸了水，变得很重。我沉得很快。我想起了一件事——老大死的时候，陆先生说——太后，度宗皇帝还有一个儿子。我当时想——一个儿子有什么用？一个儿子能撑起一个王朝吗？\n\n但我没有说出来。因为陆先生需要这个信念。\n\n现在两个儿子都死了。我也该走了。\n\n『忍死间关至此者，正为赵氏一块肉耳。今无望矣。』——这句话，我在跳海的时候想起来了。原来史书上真的会这么写我。\n\n赵氏一块肉，没了。我也该没了。」"
+]
+},
+{
+"n": "陈三",
+"i": "崖山幸存的宋军水兵",
+"p": [
+"「我叫陈三——崖山之战那天，我是张世杰船上的一名水兵。\n\n我打了三年的仗——从鄂州打到郢州，从郢州退到临安，从临安跟到了海上。三年里我没死——我一直以为自己不会死。\n\n二月初六那天早上，张世杰的副将说——今天元军要总攻了。我们有心理准备——准备了半年，就是在等这一天。\n\n但没有人想到是火攻。\n\n火船冲进来的时候，我正在船头打水。突然就看到了火——一排火船，从雾里冲出来，直直地撞在我们的船阵上。我们的船用铁索连着——第一艘船烧起来的时候，整片船阵都跟着烧起来了。铁索把火传到了每一艘船上。\n\n有人喊——砍铁索！砍铁索！但已经来不及了——火太大了。\n\n我看到旁边船上的一个士兵——全身烧着了——他没有跳进海里，而是拿起刀，冲向元军的船。他的身上在烧，但他还在跑，一直跑到了跳板上，掉进了海里。\n\n然后我落水了。不是跳下去的——是船沉了，我被带进了水里。水的上面是火——帆布在烧、船体在烧、连海水上都漂着一层着火的东西。我把头埋进水里，憋着气。\n\n从水里往上看——透过燃烧的海面，我看到了天空——灰蒙蒙的，被烟罩住了。天空下面，是烧着的人的影子。\n\n我浮起来的时候，看到不远处的崖山上站着两个人——一个大人，一个小孩。大人穿着白衣服，小孩穿着黄衣服。他们站在最高的那块石头上。\n\n大人回头看了一眼——然后跳了。小孩在他背上，没有动。\n\n我愣在那里。我知道那是什么——那是陆丞相和皇帝。\n\n我活了下来——抓住了漂在水面上的一块船板。我在海上漂了三天，被一艘渔船救了起来。\n\n后来我听说，崖山这一战死了十多万人——十万个男人、女人、小孩。大宋的全部——军队、官员、后宫、船匠、铁匠、厨子、马夫——全部都沉在了崖山前面的海里。\n\n我活了下来。不是因为勇敢——是因为我不想死。但有时候我想——也许死了更好。\n\n我现在在福建的一个镇子上做挑夫。有时候晚上睡不着，会梦到那片火海和崖山上那个穿黄衣服的小孩。\n\n他是一个六岁的皇帝。他没有跑。大宋也没有跑。」"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 崖山海战：1279年二月初六，元将张弘范率水军在崖山（今广东江门新会区）与南宋流亡舰队决战。宋军战船千余艘全部被毁，宋军死难者约十万人。这是中国古代规模最大的海战之一。\n\n② 陆秀夫负帝投海：陆秀夫背负八岁的赵昺（《宋史》记八岁，实为六岁）跳海殉国。南宋正式覆灭——从960年赵匡胤陈桥兵变到1279年，共计319年。\n\n③ 张弘范刻石：张弘范在崖山石壁上刻下『镇国大将军张弘范灭宋于此』。明代时被巡按御史徐瑁铲去，另刻『宋丞相陆秀夫死节于此』。\n\n④ 杨太后投海：杨太后在得知赵昺死讯后投海自尽。她说的『赵氏一块肉』成为南宋灭亡的著名象征。\n\n⑤ 沉没的王朝：崖山海战后七天内，海面上漂浮的尸体多达十余万具。宋朝最后的皇室、官员、军队、家属——全部葬身大海。\n\n【穿越者按】\n南宋是中国历史上第一个被北方游牧民族完全征服的汉人王朝。崖山海战以『海上沉没』的方式结束了三百余年的赵宋天下——没有战至最后一人，而是『全军裹尸海水中』。\n\n但南宋的遗产并未消失。崖山以后，元朝统治中国近百年——但南宋的文化、经济、科技、制度通过各种渠道传入了明清。今天中国南方沿海的很多家族，追溯族谱时都会发现自己的祖先在崖山之战中阵亡或投海——『崖山之后无中华』的说法虽非史实，但反映了这次事件在中华文化心理上的巨大冲击。\n\n而崖山上那两个抱在一起的尸体——大人和小孩——成了中国历史上最悲壮、最残酷、也最温柔的亡国画面。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

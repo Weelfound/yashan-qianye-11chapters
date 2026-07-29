@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 鄂州前线</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：鄂州之战（1274年九月至十一月）】\n\n鄂州（今武汉武昌），控扼汉水入江之口，上接襄阳、下连建康，是南宋长江防线上的第二道铁锁。襄阳陷落后，鄂州便成了元军顺江东下的必经之路。\n\n咸淳十年九月，伯颜率二十万元军主力，沿汉水南下。元军分三路：一路走汉水西岸攻鄂州侧翼，一路走汉水东岸截断宋军退路，一路以水师顺流直逼鄂州城下。鄂州守军——包括正规军和临时征发的浙西民兵——总数不到万人。\n\n守将张世杰，原籍范阳（今河北涿州），是金朝降将张柔的侄子。他在南宋军中一步步爬上来，靠的是实打实的战功——襄阳之战时他曾率小股水师三次突入元军封锁线送粮。朝中无人替他说话，也没有靠山。\n\n鄂州之战持续了近三个月。最大的问题不是元军的攻城能力——而是外援。张世杰向临安发出了十二道求援信，没有一道得到回应。贾似道在临安全力封锁前线真实消息，怕影响自己的权势。鄂州成了一座被遗忘的孤城。\n\n本章通过五个人的口，讲述鄂州之战的全貌：张世杰如何守城、普通士兵如何在城墙上求生、城中粮价如何一夜暴涨、元军士兵如何看待这场战争、以及——为什么最终鄂州会丢。"
+]
+},
+{
+"n": "张世杰",
+"i": "鄂州守将 · 龙虎卫上将军 · 节制鄂州诸军事",
+"p": [
+"「《宋史·张世杰传》载：世杰少从元将张柔戍杞，有罪，遂奔宋。隶淮兵中，无所知名。后以战功擢至都统制。鄂州之战，世杰以孤军御伯颜大军，坚守三月，援绝乃退。」\n\n「我十八岁那年还在杞县当元军的兵——我叔父张柔是元朝的大将，他把我安排在麾下做个百户。那时候我每天干的事情就是在汉人村庄里催粮、抓夫、砍逃兵的头。有一天我看着我的手——上面全是汉人的血。我跑了。骑了一匹马，往南跑了三天三夜，到了宋境。\n\n到了宋境我没地方去，就在淮西的兵营里当了个小卒。没人知道我是谁，也没人问——一个逃过来的北方人，能打仗就行。我从什长干起，五年升到都头，十年升到统制。没有靠山，没有门路——只有仗打得好这一条。\n\n咸淳九年，襄阳还在守。朝廷派了十二批人想突进去送粮，第一批到第十二批全折在半路上。我接了第十三批——八十个人，四十条船，装满了粮食和箭。我们从汉水上游的一个小渡口出发，趁夜顺流而下。元军的船在江面上拉了一道铁索——用木排托着，上面拴着铃铛。我让人在船上铺了一层湿棉被，又让水性好的弟兄潜到水底用锯子锯那铁索。锯到一半铃铛响了，元军的火矢像下雨一样落下来。三条船被点着了，火光照得江面跟白天一样。我叫剩下的船靠岸，把人分成两队——一队在岸上放箭掩护，一队继续锯铁索。锯了半个时辰才锯断。四十条船冲过去了十二条。\n\n这十二条船把粮食送进了襄阳。张贵将军在城头接着我们，他抱着我哭了——他说兄弟，三个月了，你是第一个进来的。我也哭了。不是因为进了城——是因为我知道，十二条船，够三万人的襄阳城吃几天？四天。最多四天。\n\n鄂州之战开始的时候，我手上有不到一万人。我的对面是伯颜的二十万大军。我给临安写了十二封信求援，每一封都石沉大海。后来我明白了一件事——没有人会来。\n\n那三个月我学会了什么？学会了靠死人打仗。城墙塌了就用人填上去，箭射光了就拆民房的木头削成箭，粮食不够了就先把战马杀了——马肉分给士兵，马骨熬汤。马杀光了，城里的狗和猫也没了。后来有人说我在城里吃人——没有。但我吃过马肉，喝过马骨汤，啃过树皮。\n\n九月底的一个早晨，我去巡视城墙。一个年轻的士兵靠在垛子上睡着了——我推了他一下，他就倒了下去，脸朝下，摔在城砖上不动了。他死了——不是被箭射死的，是被饿死的。我蹲下去把他翻过来——他嘴边的城砖上有一道干了的血痕，从嘴角一直流到下巴。他咬着自己的嘴唇死的——饿到最后一刻也不吭声。\n\n那天晚上我下了撤军的决定。不是守不住了——是人死光了。」"
+]
+},
+{
+"n": "李三",
+"i": "鄂州本地老兵 · 四十三岁 · 鄂州都统司效用",
+"p": [
+"「李三——三哥，鄂州人叫我三哥，四十三岁，本地人。我爹在鄂州当了一辈子的兵，守过江陵、守过鄂州，六十三岁那年死在城墙上——不是在打仗的时候死的，是在不打仗的时候，坐在城垛子上晒太阳，脑溢血死的。我娘说好死，没受罪。\n\n我十六岁就跟着我爹上城墙了。最开始是递箭——搬着箭筒在城墙上来回跑，一筒五十支，跑一趟师父给你一个铜板。后来当了弓手，再后来当了牌头——管十个人。鄂州这城墙上每一块砖我都认得。\n\n张将军——张世杰——他是北方人，说话带北方口音，我们听不太懂，但我们都服他。为什么服他？因为他上城墙。不是站在城楼里看，是站在垛子后面。元军的箭射过来，他不躲。他说将军躲箭，士兵就躲箭——将军站着，士兵才站着。\n\n八月的那一场仗，是我这辈子见过的最狠的。元军从早上开始攻城，一直打到天黑。他们的云梯搭在城墙上，一波人倒下去，下一波人踩着尸体继续往上爬。我旁边的垛子被回回炮打中了——石头有磨盘大，打到垛子的时候，碎石头跟碎肉混在一起炸开来。我看着那个人——叫王二小，才十九岁——变成了一摊红的东西，粘在城砖上。\n\n那天我射了两百多支箭。带了两筒箭上去，射完了又下去搬了两筒。拉到后来手已经不是自己的了——你想着要松手放箭，但手指头握得太紧了，松不开。我就对着城墙外面随便射了一箭，不是想射中什么人——是因为箭射出去以后，右手能空下来喘口气。\n\n九月的时候粮价已经涨到买不起了。一斗米多少钱？六百贯。你一个月饷银发下来，够买三天的口粮。我婆娘把家里的被褥衣服都拿去当了，换了几斗糙米。我儿子才八岁，瘦得皮包骨。他问我——爹，你天天在城墙上打仗，为什么家里还没饭吃？我说——因为朝廷没钱了。他说——爹，那你别打仗了，回来吧。我说——回不来，爹要是回来了，元军就进来了，你也没饭吃了。他不懂。八岁的孩子怎么懂这个？\n\n十月的时候逃兵越来越多了。晚上脱下军服，换上老百姓的衣服，翻城墙跑了。跑得最多的是从浙江那边调来的民兵——他们离家几千里，没有饷银，吃不上饭，旁边的人一个个死在城墙上，你觉得他们还留下干什么？我不跑。不是因为我忠心——是因为我婆娘和孩子还在城里。我跑了，他们怎么办？\n\n十一月初，张将军下令撤军。我们从北门撤，元军从南门进。我推着我娘子的后背，她抱着孩子，我们跟着人流往南跑。跑到江边的时候，我回头看了一眼镜——城墙上的灯还亮着，那是元军点着的。\n\n三十二年了——我在这座城里住了三十二年。走的那天，我连头都没回。」"
+]
+},
+{
+"n": "赵掌柜",
+"i": "鄂州城中粮商 · 五十一岁 · 赵家粮铺东家",
+"p": [
+"「我叫赵存义，鄂州城里开了三十年的粮铺。铺子在鼓楼大街东头，三间门面，后头带一个院子，院子里有两间仓房。太平年间，我仓里常年存着两三千石米——供给城里三成百姓的吃食。\n\n八月十五那天——我记得很清楚，中秋节——城里还在过节。虽然城外头在打仗，但城墙上打了一个多月，大家也习惯了。我铺子里还在卖月饼——用糙米面做的，掺了糖精，卖得还行。那天下午，城北的难民开始往城里涌——第一批人，大概两三百个。他们说是阳逻堡那边跑过来的，元军占了阳逻堡，他们连夜跑了一百里。\n\n我从那天开始涨价。不是我想涨——是买米的人突然多了三倍。原来一天卖二十石，现在一天卖六十石还不止。我的存粮半个月就见底了。我叫伙计去乡下收粮——收不到的，乡下人也在囤粮。我去找府衙——府衙说你自己想办法。\n\n九月初，一斗米涨到了五十贯。九月底，三百贯。十月中——六百贯。六百贯是什么概念？你一个七品官的月俸是四十贯。你一个月俸禄，买不了一斗米。\n\n我认识一个姓刘的布商，他关了布铺，把全部家产换成了二十石米。他跟我说——存义，这时候布有什么用？布不能吃。米能吃。米能救命。他说得对。\n\n十月底，府衙来人封了我的铺子。不是没收——是征用。程都统派了一个司务来管，说所有粮食统一配给。我说好，配给。但我留了个心眼——提前叫人挖了一个地窖，往里头存了五石米和两缸水。\n\n不是我不爱国——我五十一岁了，这辈子都在鄂州。我爱这座城。但我有个儿媳妇刚怀了孩子，她要是饿死了，我赵家就绝后了。\n\n十一月初，城里开始有人饿死。最先死的是乞丐和流民——城墙根底下，每天早上都能看到几具尸体，蜷缩着，脸色蜡黄。然后是老人、病人。最后是孩子。\n\n撤军那天，我把地窖里的五石米分给了街坊邻居——每人两斤，多了我给不了。我背着一袋米，拉着我内人、儿子、儿媳妇，跟着人群往南走。出城的时候回头看了一眼，铺子门口的招牌还在——「赵家粮铺」四个字，被风吹得晃晃悠悠的。\n\n三十年。三十年的家业。全没了。」"
+]
+},
+{
+"n": "脱脱",
+"i": "元军百夫长 · 蒙古人 · 二十八岁",
+"p": [
+"「《元史·伯颜传》载：伯颜攻鄂州，遣部将阿术率水师沿江东下。宋将张世杰以舟师扼江口，元军以火炮破其阵。伯颜遂渡江，鄂州降。」\n\n「我叫脱脱——不是丞相脱脱，那个脱脱是蔑儿乞部的，我是札剌亦儿部的。我们部落在肯特山脚下放羊，我家有三百只羊、四十匹马。蒙古人不说姓，只说部落——札剌亦儿部的脱脱。\n\n我是被抽调入伍的。大元皇帝忽必烈下旨：每户出一丁。我家三兄弟，抽了我。那年我十九岁，跟着大军从大都出发，走了整整一年才到襄阳。一路上我学会了用回回炮、学会了登云梯、学会了怎么在船上射箭——在船上是学不会射箭的。\n\n我们将军说南人软弱——一打就跑。但鄂州这地方不对。我们攻了一个月，城墙没破。两个月，城墙没破。三个月——城墙还是没破。我打了六年仗——从云南打到襄阳——没见过这么硬的城。\n\n九月底的一场攻城，我带着我的百人队冲到城墙下面。云梯架上去，我正准备往上爬——上面浇下来一锅热油。走在前面的人烧着了。不是火——是油。滚烫的油浇在人的皮肤上，那人叫不出声，张大了嘴，舌头伸在外面，整个人像一只被烫的虾一样弓起来。我往后退了两步，踩到一具尸体，摔倒了——一只手抓住我的肩膀往后拖。是我队里的一个汉人兵，叫王——叫什么来着——想不起来了。他把我拖到安全的地方。后来他死了——城墙上一箭射穿了他的脖子。\n\n我有时候想——我们打这场仗是为了什么？大汗说要打到海边去。海是什么？我没见过。我们部落的老人说，世界的尽头是一片大水。\n\n十一月的一个早晨，营里突然吹号集合。将军说宋军撤了。我们进城——城是空的。街上没有一个人，店铺的门开着，里面什么都没有。城墙上插着的还是宋军的旗子，但人已经不见了。\n\n我在城墙根发现了一个布包，打开一看——里面是一个干了的馒头，硬得像石头，上面还有牙印。一个饿死的人留下的。我把那个馒头揣在怀里——不是想留着当纪念，是觉得，一个连馒头都吃不上的军队，守了一座城守了三个月——这件事值得记住。」"
+]
+},
+{
+"n": "程鹏飞",
+"i": "鄂州副都统制 · 四十七岁 · 后降元",
+"p": [
+"「《宋史·瀛国公本纪》载：德祐元年十一月，鄂州副都统程鹏飞以城降元。同月，鹏飞随伯颜东下，为元军向导。」\n\n「我叫程鹏飞，鄂州副都统制。你如果去查史料，你会看到一句话：『程鹏飞以城降元』。六个字。我的一生就被这六个字盖棺定论了。\n\n我想说——不是这样的。但我说了也没用。历史不是由我这种人写的。\n\n我是鄂州本地人。这城里有我家的祖宅、有我爹娘的坟、有我两个妹妹。我当兵二十九年，从一个地方厢军的小兵做起，一步一步爬到副都统制。你知道一个没有背景的人要爬到这个位置有多难吗？二十九年的血和命换来的。\n\n张世杰是主将，我是副将。张将军是个好人——他正直、勇敢、不怕死。但他不是一个好的主将。为什么？因为他不懂政治。他以为打仗就是打仗，打赢了就赢了。他不知道打赢一场仗，后面还有朝堂、还有粮草、还有人心。\n\n八月的时候，我跟张将军说——将军，给朝廷写封信吧，请发援军。他写了。写了十二封。没有一封有回音。我说——将军，派人亲自去临安。他说好，派了。去的人回来了——连宫门都进不去。贾似道的人挡在外面。\n\n九月，粮价飞涨。我跟张将军说——将军，该去跟粮商谈个价，不能用市价买米，朝廷没那么多钱。他说——你去办。我去找赵掌柜——赵存义——我跟他说，老赵，你存粮多少，给我个数，朝廷征用。他看着我，说——程都统，我征用了，城里人都没饭吃，你让我怎么办？我说——你不征用，城里人也得饿死。他说——那你就征吧。我征了。\n\n十月初的一个夜里，我站在城墙上，看着远处的元军营地——连绵十几里的营火，红光映在江面上，像一条火龙。城墙上站着的士兵三天没吃过一顿饱饭了。我跟张将军说——将军，撤吧。他说——撤到哪里？我说——往南撤，撤到临安。他说——临安有四万禁军，为什么不来救我们？我说——将军，贾似道不会来的。他说——那也得守。守到死。\n\n十月底，有几个浙江兵来找我——他们跪在我面前，说程都统，让我们走吧。我们家里有老婆孩子，三个月没发饷了，我们不想死在这里。我让他们走了。张将军知道了，问我为什么放人。我说——将军，你留他们在这里，他们也是死。他沉默了很久，然后说——你说得对。\n\n十一月，元军破了东门。我带着我的亲兵撤到了城南。张将军还在北门打。我派人去找他——说将军，元军从东门进来了，撤吧。他说——不撤。我要打到最后一刻。\n\n我下令投降了。是，我降了。因为我算了账——城里还有三千百姓，他们没有吃的，没有水，元军进来了，如果不降，他们会屠城。张将军在城北打，他不知道东门的情况。他要是知道了——他也会降的。他不是一个会看着百姓死的人。\n\n后来我跟着伯颜东下。不是我愿意——是伯颜让我当向导。他说你熟悉地形，你带路。我不带，他就杀了我。我带了。\n\n后来有人说我卖国。我不知道怎么反驳。我只是想知道——那些在临安城里高喊着「死守」的人，他们在哪里？他们在干什么？他们在西湖边上写诗。\n\n二十九年的军旅生涯，一顶「降将」的帽子。够了。」"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 鄂州之战（1274年九月至十一月）：《宋史·张世杰传》载：「世杰提孤军御伯颜于鄂州，力战数月，援绝，乃引兵入卫临安。」同期《元史·伯颜传》记载：「伯颜攻鄂州，宋将张世杰以舟师扼江口，伯颜遣阿术以火炮破之。」双方在鄂州激战约三个月，元军最终突破防线。\n\n② 粮价暴涨：《钱塘遗事》记载，鄂州围城期间米价暴涨，「斗米六百贯」，这是有史料依据的极端情况。围城导致供应链断裂，加上难民涌入，粮食价格飙升是宋代围城战的典型现象。\n\n③ 程鹏飞降元：《宋史·瀛国公本纪》明确记载「程鹏飞以城降元」。元军利用降将作为向导继续东下，程鹏飞确实参与了后续的攻宋战役。\n\n④ 张世杰求援无果：张世杰十二道求援信的故事，见于《癸辛杂识》。贾似道为保权位而瞒报前线军情，是南宋末年的重大政治问题。\n\n【穿越者按】\n鄂州之战是南宋长江防线的第二道锁被撬开的时刻。从某种意义上说，它比襄阳陷落更致命——襄阳失守时，南宋还有郢州、鄂州两道防线可以退守。鄂州失守后，元军面前只剩下一马平川的江东平原。\n\n这章里的五个人——守将张世杰、老兵李三、粮商赵存义、元军百夫长脱脱、副将程鹏飞——他们各有各的立场，各有各的选择，各有各的无奈。张世杰守到了最后一刻，程鹏飞选择了投降，赵存义藏了五石米留给未出生的孙子。没有谁是纯粹的好人，也没有谁是纯粹的坏人。\n\n战争把人逼到了绝境，然后让他们做出选择。有些人选择死，有些人选择投降，有些人选择生。没有对错——只有活着。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

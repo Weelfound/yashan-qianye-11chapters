@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 天目山篇</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：1274年的南宋】\n\n南宋咸淳十年（公元1274年），距临安陷落还有两年。这一年春天，宋度宗赵禥病逝，四岁的赵㬎继位，由太皇太后谢道清摄政。国势危如累卵，但临安城里的歌舞升平一如既往——西湖的画舫上每晚亮着灯，权相贾似道依旧在葛岭的别墅里斗蟋蟀，朝堂上的奏折依旧在争论「和战」二字。\n\n但在长江以北，蒙元帝国已经完成了最后的整合。忽必烈在1271年改国号为「大元」，1273年攻破襄阳——这座南宋守了六年的坚城最终陷落，通往长江的门户就此敞开。伯颜被任命为征宋大元帅，统领二十万元军，分两路南下：一路沿汉水入长江，一路取道淮西直扑临安。\n\n南宋的防线布局是这样的：襄阳失守后，郢州（今湖北钟祥）是第一道防线，鄂州（今武汉武昌）是第二道防线。元军如果突破这两道防线，就可以顺长江东下，直捣建康（南京）和临安。而在临安以西，天目山脉是最后一道天然屏障——翻过天目山就是临安城，没有任何天险可守了。\n\n这就是周七站在城墙上的时候，南宋的天下大势。他不是将军，不是文官，只是一个天目山脚下打了半辈子猎的农民。他不知道伯颜是谁，不知道襄阳陷落意味着什么，也不知道临安城里正在争论什么。他只知道——县里来人说要征兵，他儿子才十二岁，所以他去了。"
+]
+},
+{
+"n": "周七",
+"i": "天目山猎户 · 五十四岁 · 征召兵",
+"p": [
+"「史料中的南宋民兵制度：《宋史·兵志》载，南宋在沿江各州设「义勇」和「民兵」，平时务农，战时征发。每户抽一丁，自备弓弩、口粮，无饷银，仅发「菜钱」（每日约二十文）。天目山一带属临安府，1274年秋接枢密院令，於於潜、昌化、新城三县抽丁五百人，编入殿前司后军，协守鄂州。」\n\n「你问我叫什么？周七，周围的人都叫我老七——不是排行第七。我爹生了我们兄弟七个，活下来的就我一个，所以叫周七。我爹是猎户，我爷爷也是猎户，到我这儿还是猎户。天目山北面那个陈家村——那是我家，我在那儿住了五十四年，闭上眼睛也能数出山上每棵松树的位置。没读过书，不识字，最远去过於潜县城，那是每年秋天去卖皮子的时候——走四十里山路，天亮出发，天黑前到。\n\n我家里就三口人：我、我婆娘、我儿子。我儿子叫石头，今年十二了——虚岁十三。他娘说叫他念书，我说念个屁，陈家村连个私塾都没有，你去哪儿念？跟着我上山打兔子，长大了能糊口就行。我婆娘骂我没出息，我说没出息就没出息吧，咱家三代都是这么过来的。\n\n去年秋天，县里来了个人，穿着青衣，说自己是枢密院派来的。他说元军打到淮河了，要在浙江各地抽丁去守鄂州。村长敲锣把全村人叫到祠堂门口，那人拿出一张纸念——念的是什么我也不懂，就听懂了一条：每户出一丁，三天后在於潜县城集合。我问能不能不去？那人说可以。我问那行，我不去。那人又说——不去也行，出一百贯钱雇人顶替。一百贯？我一年卖皮子加打短工，满打满算也就挣七八贯。哪来一百贯？\n\n村长说老七你就去吧，你家石头还没成年，你去了你家的差就免了。我问去多久？村长说打完仗就回来。我问什么时候能打完？村长说——谁知道呢。我婆娘当天晚上哭了一宿，第二天一早给我烙了十张饼，往我包袱里塞了两双布鞋。石头站在门口不说话，就看着我。我摸了一把他脑袋说，爹去几个月就回来，你好好看着你娘。\n\n我和村里另外三个男人一起上路。走了三天到的於潜，然后跟着一个姓王的指挥——他让我们管他叫王头——一路往北走。走了多长时间我也不知道，就记得走了很久很久。到了鄂州的时候，已经是九月了。城墙很高，江面很宽，风里有股说不出来的味道——后来才知道，那是上游漂下来的死尸的味道。」"
+]
+},
+{
+"n": "周七·续",
+"i": "",
+"p": [
+"「宋元两军在鄂州外围的兵力对比：宋军各部加上临时征发的民兵约八万人，元军主力十二万。元军配备回回炮（重力抛石机，可抛射百斤石弹）和火器（震天雷），宋军以弓弩和城防器械为主。」\n\n「上了城墙我才知道，打仗不是我想的那样。我以为打仗就是两拨人站成一排，拿着刀互砍——跟说书人讲的一样，关公战秦琼。但实际情况是什么？是站在城墙上，看着远处的江面上冒出密密麻麻的船——多到你看不见江水。然后那些船靠岸，穿着皮甲的人从船上跳下来，先是在岸上列阵，然后开始往这边走。\n\n我拿着弓的手一直在抖。不是害怕——后来我才知道那是害怕——当时我以为是自己饿了。我身边的另一个人，也是从天目山那边来的，叫陈大，比我小两岁。他说老七你手抖什么？我说没抖，他说你他妈就是在抖。我说我真没抖。他说你看你的箭头——我的箭头果然在晃。\n\n第一次接战是在我们到鄂州的第七天。元军先是用投石机往城墙上砸石头——那些石头有磨盘那么大，飞过来的时候带着风声。我躲在城墙的垛子后面，第一块石头落在城墙外头，震得我觉得整面墙都在晃。第二块砸中了城墙垛口——轰的一声，碎石头和碎肉炸开来。我旁边垛子后面蹲着三个人，砸进去以后没了——不是不见了，是变成了红色的渣子。\n\n冲锋号吹响的时候，元军抬着云梯开始跑。王头喊放箭——我就放箭，我也不知道射中了没有。一支箭射出去，拉弓，再射，再拉弓，手已经不是抖了，是完全没知觉了。后来有人喊浇水——往城墙外面浇热油，然后扔火把。城墙外面的人就开始叫——那声音我这辈子忘不了。火烧在人身上是什么声音？是嗞嗞的，跟烤肉一样，但人发出的声音是——是人的声音。\n\n第一天打下来，我还活着。陈大也活着。我靠在城墙根上，王头过来发了两个馒头。我吃着吃着就哭了——不是想哭，是眼泪自己往外淌。陈大说老七你怎么哭了？我说我没哭。他说你他妈就是哭了。我说我真没哭。他说你看看你脸上。我一摸，满脸都是湿的。」"
+]
+},
+{
+"n": "王头",
+"i": "殿前司后军指挥 · 从九品 · 四十二岁",
+"p": [
+"「《宋史·职官志》：殿前司统辖禁军，下设若干指挥，每指挥约五百人。从九品「承信郎」为最低品级的武阶官，负责具体作战单位的训练和指挥。鄂州之战期间，殿前司后军是从浙江征调的部队，担任城防辅助任务。」\n\n「别叫我王头——我姓王，叫王贵——但我手底下的人都叫我王头。我跟他们说了多少回了，叫我王指挥——虽然我只有从九品，从九品也是品。可这帮浙江来的民兵不认这个，他们就认「头」——王头、李头、张头。算了，叫就叫吧，总比叫我「老王」强。\n\n我当兵二十三年了。二十三年——我今年四十二，十八岁入伍。最开始是在建康当禁军，后来调防到鄂州，再后来襄阳告急，我被派去援襄——去了三次，三次都没能进去。襄阳城被围得铁桶一样，江面上全是元军的战船，陆地上全是元军的营寨。第三次我们想趁夜从水路偷进去——四十条船，装满粮食和箭矢——结果被元军的巡逻船发现了。火矢射过来，江面上烧成一片。我亲眼看着旁边的船被烧穿，船上的兄弟身上着了火，跳进江里还是烧——因为江面上也有火。那一次我带了八十个人去，活着回来的十一个。\n\n后来襄阳陷落了，我们就退到了鄂州。鄂州守将是张世杰——那是个能打仗的人。但能打仗有什么用？襄阳六万人守了六年，最后还是降了。鄂州城里正规军加民兵不到万把人，能守多久？我不说，大家心里都明白。\n\n我手底下这拨人——从天目山那边来的——全是农民、猎户、打鱼的，没一个正经当过兵。我在城墙上教他们怎么放箭、怎么躲石头、怎么用长矛刺人——刺出去以后要拔出来，不拔出来你的矛就卡在人家身体里了。说这些的时候我自己都想笑——我教一群猎户怎么杀人。他们打了一辈子猎，杀兔子、杀野猪，现在来杀人。杀兔子不犯法，杀人犯法——但打仗的时候杀人不犯法。打仗的时候杀得越多，你活下来的概率越大。\n\n你说我为什么当兵？我不当兵能干什么？我十八岁那年，建康城里招禁军，管吃管住发饷银——虽然饷银少得可怜，但总比在家种地强。我爹是佃农，种地主的田，一年到头交了租子就剩不下几斗米。我娘生我的时候难产死了，我爹在我十二岁那年去世了——生病，没钱治。所以我当了兵。当了兵我就不用饿死了。\n\n这一当就是二十三年。没娶上婆娘，没有孩子，没有家。军队就是我的家。我手底下这些人就是我的兄弟——虽然他们是农民、猎户、打鱼的，虽然他们连箭都射不准，虽然他们第一天打仗的时候吓得尿裤子——但是他们是我的兄弟。我让他们活着回去，这是我的活。」"
+]
+},
+{
+"n": "陈大",
+"i": "於潜县民兵 · 三十二岁 · 同村",
+"p": [
+"「元代成书《钱塘遗事》记载，浙西民兵多为「乡间农夫，未尝识兵，仓卒被驱，执戈戟为士卒」。时任台谏官陈文龙上疏曰：「沿江之民，驱之使战，无异驱牛羊以饲虎。」——这正是周七、陈大们命运的写照。」\n\n「我叫陈大——我爹生了我，也没读过书，就叫我陈大。我和老七是一个村的——陈家村，听起来像是我家开的，其实不是，全村的人都姓陈，只有老七姓周——他妈是外来户。老七比我大二十多岁，但在村里我们都叫他老七。他这个人倔，嘴硬，死要面子。但他是个好人。\n\n我比他先报名，不是我想去。我家里有老娘和媳妇，还有个三岁的闺女。村里说每户出一丁——我家就我一个男人。那我能不去吗？不能。老七他儿子十二，他要是去了他儿子就没人管了。我倒好，我走了家里还有我媳妇顶门立户。所以我去得比他早一天，在於潜县城集合的时候看见他也来了，当时我就笑了——我说老七你不是说不来吗？他说你闭嘴。\n\n在鄂州的那些日子，白天我们站在城墙上看着远处的元军营地——他们的帐篷多到看不到边，烟囱升起来的烟像一层雾，雾下面是黑压压的人头。晚上我们缩在城墙底下，江风吹过来冷得要命。老七的腿开始疼，他年轻的时候打猎摔断过腿，天一冷就疼。我问他疼得厉害不？他说不疼——但我知道他在说谎，因为他晚上翻来覆去睡不着。\n\n有一天下雨——长江边的雨，是一下就下一天那种。雨落在城墙上，墙上化开的雪水混着血水流下来，城墙根底下全是红色的。王头说今天不打仗，大家歇一天。我们靠在一起取暖，老七拿出他婆娘给他纳的鞋底来磨——他说闲着也是闲着，磨亮了到时候跑得快。我说你跑那么快干什么？他说——跑得快才能活着回去见我儿子。\n\n打仗最可怕的是什么你知道吗？不是你身边的人死了。人死了你就看他躺在那儿，你甚至没有感觉了——因为没时间感觉。最可怕的是——你开始忘记他们了。第一天一起吃饭的那个人的脸，三天以后你就想不起来了。我拼命回想那个人的样子——他姓什么来着？怎么死的来着？我就是想不起来。但我知道他在那里待过，我们蹲在一个垛子后面说过话，他跟我说他想回家看他闺女——跟他闺女比起来，死都不算什么了。这句话我一直记得。」"
+]
+},
+{
+"n": "石头",
+"i": "周七之子 · 十二岁 · 留守村民",
+"p": [
+"「《宋会要辑稿·食货》载，南宋在征兵时规定「年二十至六十为丁」，但实际操作中「有司为足数，往往丁壮不足而驱老幼、取单丁」。石头的父亲周七——五十四岁——便是这条政策下的典型。青壮年要么逃亡、要么已经战死，剩下的只能让老农顶上。」\n\n「我叫石头。我没大名——我爹说等我念了书再取大名，但村里没有私塾，所以到现在还是叫石头。我今年十二——虚岁十三，我爹说的。他说他走的时候我十二，他回来了我就十三了。可他在走的头天晚上摸着我的头说——石头，爹可能回不来了。我说你说的什么话。他说人得把最坏的事先想好了，万一真回不来，你就是家里唯一的男人了。那年我十二，我不懂什么叫「唯一的男人」——后来我懂了。\n\n我爹走了以后，我每天晚上睡不着。村里走了四个男人——老七叔、陈大叔、李家的二叔、还有河西的赵叔。陈家村一共四十来户人家，走了四个，村里一下子就空了。我和我娘还有陈大的媳妇、李家的婆婆几个人一起过日子。白天还好——砍柴、挑水、去地里翻土——忙起来顾不上想。但一到晚上，我娘就坐不住。她总是坐在门口往村口看——虽然什么都看不见——她说你爹出门的时候带了两双布鞋，十张饼，够不够吃啊？我说够的，爹是猎户，出门会找吃的。她说元军打到哪里了？我说我不知道。她说你爹会不会有事？我说不会的。\n\n但我知道，我不可能知道。\n\n有天晚上我做了个梦——梦见我爹回来了，站在村口，穿着走的时候那件灰布棉袄，冲我招手说石头你过来。我跑过去，跑着跑着路就变长了，怎么跑都跑不到他面前。然后我爹开始往后退，越退越远，最后变成一个小点，不见了。我吓醒了，浑身是汗。我娘抱着我说——梦是反的，你爹没事。\n\n后来有人从外头回来——不是我们村的，是邻村的一个男人。他逃回来了，说鄂州在打仗，死了好多人，城墙上的水龙头——就是那个叫啥，用来往下倒热油的——都在往外淌血。他说他看到浙兵的箭射光了，元军爬上城墙，城墙上一片红的。我娘问他——你认不认得一个叫周七的，天目山那边来的猎户？他说不知道，人太多了，谁认得谁。\n\n我娘没哭。她坐在灶台边，灶膛里的火照在她脸上，红红的，看起来像在哭，但我知道她没哭——因为她跟我说，你爹会回来的，他答应过你。\n\n那年我十二，我学会了一件事——等人。」"
+]
+},
+{
+"n": "谢道清",
+"i": "太皇太后 · 六十四岁 · 临安",
+"p": [
+"「《宋史·后妃传》载：谢道清，天台人，理宗皇后。度宗即位后尊为皇太后，恭帝即位后尊为太皇太后，垂帘听政。蒙古南侵时，她「命抚谕中外，出内库银十万两、帛七万匹以助军需」。但她的真实处境是——朝中无将可用，国库空虚，和战两派争论不休，而她只是一个六十四岁的女人。」\n\n「他们说我是摄政太皇太后，听起来很威风——六十四岁的太后坐在帘子后面，小皇帝坐在前面，满朝文武跪在下面，一切决断都出自于我。但实际上呢？我坐在帘子后面，听着他们在下面吵——王爚说要战，陈宜中说要和，留梦炎不说话。他们吵完了看着我，我说——你们觉得怎么好就怎么办吧。\n\n不是我不想管。是我不知道怎么管。我十三岁入宫，在深宫里过了五十一年。我知道怎么在后宫生存——谁得宠、谁使绊子、谁该拉拢、谁该打压——这些我懂。但打仗？我连长江都没有见过。兵——我怎么知道兵在哪里？民——我怎么知道民在想什么？国库——我知道国库空了，但空到什么程度？谁也不知道，因为没人跟我说实话。\n\n度宗在位的时候，贾似道把持朝政。我那时候是皇太后，但我不过问政事——不是不想问，是不该我问。后宫不得干政，这是祖训。等到度宗驾崩了，我的小孙子——四岁——坐在皇位上，他们把我推出来主持大局。我一个六十多岁的老太太，从来没有上过朝的人，突然要我决定：是要打还是要降？\n\n我知道襄阳失守意味着什么。那天消息传到临安，宫里一片死寂。我坐在寝殿里，听着外面的宫女在哭——她们不知道襄阳在哪，她们只是听人说「襄阳没了」，然后就开始哭。我叫人把内库的银子拿出来——十万两——充作军费。又把七万匹帛拿出来——可以做军衣。但这够用吗？不够。远远不够。\n\n我派了人去前线劳军。回来的人跟我说——太后，军士们已经三个月的军饷没发了。我说为什么？他说——朝廷没钱了。我说贾似道不是刚收了经界钱？那些人面面相觑，没人回答我。\n\n我知道我挡不住元军。我知道临安迟早要陷落。但我不能让这话从我嘴里说出来——我是太后，我要是说「守不住了」，下面就全散了。所以我每天都上朝，坐在帘子后面，听着那些人吵——和还是战？贾似道是贬还是不贬？军饷从哪里来？——我听着，然后说，你们觉得怎么好就怎么办吧。\n\n这句话是我唯一能说的话。因为我没有答案。」"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 鄂州之战（1274年九月至十一月）：史料记载，元军主力在伯颜率领下，由汉水入长江，于鄂州与宋军激战。宋军统制张世杰率军守城，终因寡不敌众而退守下游。周七、陈大等浙西民兵的参战记录，见《宋史·瀛国公本纪》「诏发浙西诸郡兵赴援」一条。\n\n② 南宋民兵征调制度：《宋会要辑稿》详细记载了每户一丁的征调办法，及「免丁钱」（出一百贯可免役）的替代条款。周七面对的选择——去或出一百贯——完全符合史料描述。\n\n③ 谢道清垂帘听政：咸淳十年至德祐二年间，谢道清以太皇太后身份摄政。她出内库银十万两犒军的记录见于《宋史》本纪。她在一封书信中写道：「吾六十余岁，遭此变故，生何益，死何恨？」她的无奈和无力，是南宋末年后宫政治的真实写照。\n\n【穿越者按】\n我回到了1274年的天目山脚下。我面前站着一个五十四岁的老猎户，他要去打仗了。我问他你知道为什么打仗吗？他说不知道。我问他你知道元军是谁吗？他说不知道。我问他你知道你守的那个城叫什么名字吗？他说——好像是叫鄂州。\n\n这就是南宋末年的底层士兵。他们不知道天下大势，不知道王朝更迭，不知道襄阳陷落意味着什么。他们只知道——县里来人说要抽丁，不去就要交一百贯。他们扛着修锅和柴刀改装的兵器，揣着家人烙的饼，一路向北走，去守一座他们连名字都念不清楚的城。\n\n而在临安的皇宫里，一个六十四岁的老太太坐在帘子后面，听着满朝文武争论不休。她说不出「和」也说不出「战」——因为她很清楚，不管她说哪一个，结局都一样。\n\n这本书里没有英雄。只有两个数字：五十四和六十四——一个猎户的年龄，一个太后的年龄。他们都在同一个时代的洪流里，做着各自能做的事情。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

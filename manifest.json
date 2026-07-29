@@ -1,0 +1,11 @@
+{
+  "name": "崖山前夜",
+  "short_name": "崖山前夜",
+  "description": "穿越者眼中的南宋最后五年",
+  "start_url": "index_崖山前夜.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f0f",
+  "theme_color": "#b8944a",
+  "lang": "zh-CN"
+}

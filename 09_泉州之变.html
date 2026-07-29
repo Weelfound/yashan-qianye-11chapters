@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 泉州之变</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：泉州之变（1276年—1277年）】\n\n景炎元年（1276年）十一月，流亡朝廷的船队抵达泉州港外。泉州市舶使蒲寿庚——阿拉伯商人后裔——在经历了三天的权衡后，关闭泉州城门，杀死城内南宋宗室三百余人，降元。\n\n蒲寿庚的叛变对流亡朝廷是致命打击——泉州是当时世界最大的港口，宋政府的市舶司年收入占全国财政的近二十分之一。失去泉州意味着失去了最后的经济支撑。\n\n本章通过五个人的视角讲述泉州之变：蒲寿庚（降元的决策者）、宋宗室赵时赏（被杀的赵家人）、泉州商人李二郎（夹缝中的商人）、元军将领唆都（接收泉州的元将）、以及一个泉州本地的阿拉伯商人后代。"
+]
+},
+{
+"n": "蒲寿庚",
+"i": "泉州市舶使 · 降元的决策者",
+"p": [
+"「《宋史·瀛国公本纪》载：景炎元年十一月，元兵入福建。泉州提举市舶蒲寿庚叛，杀宋宗室及淮兵之在泉者。帝舟迁潮州。」\n\n我姓蒲。我爷爷从大食（阿拉伯）来泉州做生意，在这里扎根。到我这代，已经是第三代泉州人了。我管泉州市舶司二十年——南宋朝廷三分之一的商税从泉州来。\n\n景炎元年十月，流亡朝廷的船到了泉州港外。张世杰派人来找我——蒲先生，皇帝在船上，需要粮食和淡水。\n\n我让人告诉他们——等着。\n\n我在城头站了一夜。海上有几百艘船——破破烂烂的，很多船帆都破了，用布条补着。这就是大宋最后的朝廷。\n\n我跟手下商量了三天。泉州有四十万人口——四十万人要吃饭、要活命。如果我跟流亡朝廷走，元军到了泉州，全城的人都会死。如果我不跟，至少泉州城里的人能活。\n\n我选了让泉州人活。\n\n我让人把城门关上，在城头挂上了元军的旗子。张世杰在城外骂我——蒲寿庚！你辜负了大宋！\n\n我没有回应。\n\n元军到了。我开门迎接。元将唆都问我——蒲先生，城里有多少宋人宗室？我说——三百多人。他说——交出来。\n\n我交了。三百多人在泉州西门外被处决。我站在城墙上看着——血把西门的石板染红了。\n\n有人说我残忍。我觉得他们不懂。乱世里没有对错，只有选择。我选择了让泉州活着。\n\n后来我继续当我的市舶使，做了十五年。我赚了很多钱，元朝重用我。但我从来没有再回过西门外的那块石板地。"
+]
+},
+{
+"n": "赵时赏",
+"i": "宋宗室 · 被杀的赵家人",
+"p": [
+"「我叫赵时赏。我是赵匡胤的第六世孙。大宋的皇室宗亲——但不是什么重要的宗亲，就是一个有赵家血统的人。\n\n临安陷落后，我跟着流亡朝廷到了泉州。我以为蒲寿庚会帮我们——他吃了二十年大宋的俸禄，管了二十年泉州市舶司，他应该帮我们。\n\n但我错了。\n\n那天早上，有人来敲门——是蒲寿庚的手下。他们说——赵先生，蒲大人请你到府上议事。\n\n我去了。我一进大门，就看到两排刀斧手站在院子里。蒲寿庚坐在大厅里，面前放着一壶茶。他说——赵先生，对不住了。元军到了。我不能让泉州为你们陪葬。\n\n我说——蒲寿庚，你吃的宋朝的饭！他说——我吃的泉州的海风。\n\n我被人拖到了西门。那里已经有几百个赵家的人——老的、小的、男的、女的。有人跪在地上哭，有人骂，有人念佛。\n\n我站在那里，看着天。我是赵匡胤的后代。三百年前，我的祖先带兵打天下；三百年后，我被人像杀鸡一样杀掉。\n\n刀落下来的时候，我想——大宋亡了。我们赵家人，也该亡了。"
+]
+},
+{
+"n": "李二郎",
+"i": "泉州商人 · 蒲寿庚账下的亲信",
+"p": [
+"「我叫李二郎——泉州商人，蒲寿庚账下的账房先生。我跟着蒲先生干了十二年，管他的账目。\n\n蒲先生决定降元那天，我在他房里算账。他坐在椅子上，看着窗外的大海，一动不动。我问他——蒲先生，真的要降？\n\n他说——二郎，你觉得泉州能打吗？我说——不能。他说——那不就对了。不能打，就降。\n\n我说——那城外的皇帝怎么办？他说——皇帝？那个坐在破船上的小孩，算哪门子皇帝？一个死了一半的朝廷，我不可能拿泉州四十万人去换他们多活两个月。\n\n后来他去城头跟张世杰说话。回来后，一直没说话。晚上我给他送茶，他站在窗边，手里拿着一块玉佩——是宋朝皇帝赐给他的。他说——二郎，你说这东西值多少钱？我说——无价。他说——不。值不了多少。天下变了。\n\n他让我把玉佩扔进了海里。"
+]
+},
+{
+"n": "唆都",
+"i": "元军将领 · 接收泉州",
+"p": [
+"「《元史·唆都传》载：唆都，蒙古札剌儿氏。至元十三年入福建，泉州蒲寿庚降。唆都入城，抚定军民，授寿庚以吏部尚书。」\n\n我是唆都。蒙古人。打了半辈子仗。泉州是我见过的最大的城——比大都、比临安、比金朝的中都还要大。港口里停着几千艘船，桅杆像一片森林。\n\n蒲寿庚开了城门。他是个聪明人——知道什么时候该降。我进城后封了府库，查了户口——四十万人，三千条商船，一年的商税够元军打一年仗。\n\n我报告了大汗——泉州不费一兵一卒拿下了。大汗很高兴。\n\n蒲寿庚问我——将军，城里的宋朝宗室怎么办？我说——杀。留着也没用，留着反而会闹事。\n\n三百多人，杀了一天。但泉州保住了。老百姓该开店开店，该出海出海。几个月后，泉州的港口比战前还热闹。\n\n这就是我们蒙古人的打法——该杀的杀，该用的用。蒲寿庚能用，就用。泉州能用，就留。"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 蒲寿庚叛宋：蒲寿庚，阿拉伯裔富商，宋末任泉州市舶使三十年。1276年十一月降元，杀宋宗室及淮兵在泉者。元朝任其为福建行省中书左丞，继续掌管泉州海外贸易。\n\n② 泉州的重要性：宋元时期泉州是世界第一大港，年贸易额超过200万贯。南宋政府的市舶收入是财政支柱之一，泉州市舶司贡献最大。\n\n③ 宋宗室在泉州的命运：蒲寿庚杀死的宋宗室包括赵时赏等三百余人。南宋的赵氏子孙在临安陷落后四散逃亡，许多人聚集在泉州等待出海——结果成了蒲寿庚的投名状。\n\n【穿越者按】\n蒲寿庚的选择是典型的「商人逻辑」——谁的拳头硬就跟着谁。在乱世中，这种选择是最理性的，也是最冷酷的。泉州的叛变不是个体的背叛，而是整个商业阶层在利益和忠诚之间的选择——商人选择了利益，历史选择了商人。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

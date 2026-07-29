@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 流亡海上</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：流亡海上（1276年—1278年）】\n\n1276年正月临安陷落后，南宋并未完全灭亡。益王赵昰（宋度宗庶子，年八岁）在陆秀夫、张世杰、陈宜中等人的护卫下逃出临安，先至温州，后至福州。同年五月，赵昰在福州即位，改元景炎，是为宋端宗。\n\n流亡朝廷在海上辗转二年，先后驻跸福州、泉州、潮州、惠州、井澳等地。元军一路追击——泉州蒲寿庚叛变，城不能入；井澳遭遇飓风，端宗落水染病；流亡船队从一千余艘锐减至不足三百艘。\n\n1278年四月，端宗在硇洲岛病逝，年仅九岁。其弟赵昺继位，改元祥兴。流亡朝廷迁至崖山——这是南宋最后一块陆地。\n\n本章通过五个人的视角讲述这段海上流亡史：小皇帝端宗（一个九岁孩子的生死经历）、陆秀夫（王朝最后的维系者）、张世杰（流亡舰队的统帅）、蒲寿庚（泉州叛变的富商）、以及一个福建渔民船夫在海上遇见流亡船队的故事。"
+]
+},
+{
+"n": "赵昰",
+"i": "宋端宗 · 流亡海上的小皇帝",
+"p": [
+"「《宋史·瀛国公本纪》附益王传载：德祐二年五月，益王即位于福州，改元景炎。十一月，元兵入福建，航海至泉州，蒲寿庚来降，遂趋潮州。景炎三年三月，至硇洲，帝崩，年九岁。」\n\n「我叫赵昰。史书上叫我宋端宗。我只当了两年皇帝，大部分时间在海上漂着。死的时候九岁——不是打仗打死的，是掉进海里淹了大半条命，后来又得了病，就死了。\n\n我记事的时候已经在逃了。所以我不觉得有什么奇怪的。每个小孩记事的时候都在做一些事——有的小孩记事的时候在学写字、放风筝、过年吃糖。我记事的时候在船上。\n\n福州那是我第一次看到大海。很大。大到我不敢靠近船舷——我总觉得会掉下去。陆秀夫——陆先生——他拉着我的手说——陛下，不用怕。有臣在。我说——我们要去哪儿？他说——去南边。去一个安全的地方。\n\n船走了三天。没有陆地。每天都是天和水，天和水。我开始习惯船上的晃动了——吃饭的时候晃，睡觉的时候晃，连做梦都在晃。\n\n在泉州，我们靠岸了。船上已经没什么吃的了——咸鱼、饼子、还有一点米。陆先生说——陛下，蒲寿庚是泉州的富商，他会接济我们的。结果蒲寿庚没有来。他关上了城门，派人告诉元军我们在这里。\n\n我又回到了船上。从那天起，我再也没有踏上过陆地。\n\n海上不是没有陆地——是陆地上有元军。每次我们说——陛下，靠岸吧——结果消息就来了——元军在前面的城里。我们只能继续走。船上的日子越来越难了——淡水越来越少，吃的越来越少。我最喜欢吃咸鱼——不是喜欢吃，是只有咸鱼吃。\n\n在井澳，海上起了大风。我从来没有见过那么大的风——天黑了，海黑了，船像一片树叶一样被抛来抛去。船舷那边传来喊叫声——好多船被浪打翻了，人掉进了海里。我听到他们喊——救命——救命——然后声音就没了。\n\n我的船也翻了。我掉进海里，喝了好几口海水。咸的，苦的。有人在拉我——是陆先生。他把我的头托出水面，船上的人用绳子把我们拉了上去。我浑身湿透了，冷得要命，从那天起，我就开始咳嗽。\n\n到了硇洲岛，我已经走不动了。陆先生背我下船。岛上有个小村子，只有十几户人家。我躺在一张竹床上，看着屋顶上漏下来的光。陆先生坐在我旁边，什么都没有说。\n\n我说——陆先生，我是不是要死了？他说——陛下不要说这样的话。我说——我不怕死。只是我死了以后，弟弟怎么办？\n\n我没有活到十岁。死的时候，陆先生哭了——他从来没有哭过。我看着他哭，想说——不要哭。但我说不出来了。\n\n我死后，弟弟赵昺当了皇帝。他在崖山投了海。六岁。南宋的最后一个皇帝。」"
+]
+},
+{
+"n": "陆秀夫",
+"i": "左丞相 · 流亡朝廷的脊梁",
+"p": [
+"「《宋史·陆秀夫传》载：秀夫，字君实，楚州盐城人。景炎元年，秀夫以礼部侍郎从益王入海。端宗崩，群臣多欲散，秀夫曰：『度宗皇帝一子尚在，将焉置之？』乃与张世杰共立卫王。崖山败，秀夫先驱妻子入海，自负幼帝赴水死，年四十四。」\n\n「我叫陆秀夫。陆秀夫——这个三个字在史书上写在『忠义传』的第一篇。不是因为我做了什么了不起的事——只是因为我做了该做的事。\n\n临安陷落后，我带着益王从城里逃出来。当时城门口全是元军——我是穿着老百姓的衣服混出去的。我把益王放在一个柴筐里，上面盖着稻草，推着一辆独轮车出的城。\n\n到了福州，我让益王即位。有人反对——他们说，皇帝（赵㬎）还活着，虽然被元军俘虏了，但毕竟是大宋的正统。我说——正统不在玉玺上，在大宋子民的心里。赵㬎被俘了，但大宋还没有亡。\n\n益王是个孩子。九岁。他问我的问题经常让我不知道该怎么回答。有一次他问我——陆先生，我们要去哪儿？我说——去一个没有元军的地方。他说——那不就是死吗？\n\n我愣住了。一个九岁的孩子，比我想的明白。\n\n海上是最难的日子。没有淡水的时候，我们用布接雨水；没有粮食的时候，我们吃海藻、吃生鱼。益王——不，端宗——他从来不抱怨。他只是一个九岁的孩子，但他从来不抱怨。每当看到他坐在船头，看着看不到边的海，我心里就有一块地方在疼。\n\n端宗病死后，有些人说——散了吧。各回各家。我站出来说——度宗皇帝还有一个儿子在这里。只要还有一个赵家的人活着，大宋就没有亡。\n\n张世杰支持我——他不善言辞，但他支持我。我们立了赵昺为帝——六岁。然后迁到崖山。\n\n崖山不是个适合守的地方——背靠大海，没有退路。我曾建议张世杰在崖山外面驻军，占据海口，进退有据。他没听。他是个军人，军人的想法是在陆地上打——但他的打法错了。\n\n祥兴二年二月初六，崖山海战。元军从北面攻进来——张弘范的水军，一千多艘船。张世杰的舰队乱了。我站在崖山上，看到海面上到处都是船——打散的船、着火的船、沉下去的船。\n\n我知道——结束了。\n\n我回到营帐里，幼帝——赵昺——坐在那里。他说——陆先生，外面怎么了？我说——没事，陛下。你饿不饿？他说——不饿。\n\n我看着他的脸。六岁。端宗死的时候九岁。这个六岁。两个皇帝，加起来活了十五年。\n\n我跪在他面前。我说——陛下，大宋的天下——到今天为止了。他说——那我们怎么办？我说——陛下——你跟我一起走。\n\n我背着他走到崖边。海风很大，把他的头发吹起来。他问——我们去哪儿？我说——去找哥哥。他说——哥哥在哪儿？我说——在海里。\n\n我把他放在背上，跳了下去。海水很冷。我感觉到他抱着我的脖子——抱得很紧。我听到他说——陆先生——我冷。我说——一会儿就不冷了。\n\n他松开了手。\n\n我也松开了。\n\n史书上说我『负帝投海』。其实不是我背着他跳的——是我抱着他跳的。他是我的皇帝——虽然只有六岁，虽然他什么都做不了——但他是我最后的皇帝。"
+]
+},
+{
+"n": "张世杰",
+"i": "流亡舰队统帅 · 崖山最后之将",
+"p": [
+"「《宋史·张世杰传》载：世杰，范阳人。少从元将张柔戍杞，有罪来归。累功至黄州武定诸军都统制。崖山败，世杰断维突围，收残兵至海陵山，欲奉杨太妃求赵氏后立之。飓风大作，将士劝登岸，世杰曰：『无以为也。』登桅楼，溺死。」\n\n「我是张世杰。崖山最后一战，我活了——不是因为我跑得快，是因为我不想死。我还想找到赵家的人。\n\n我本来不是宋人——我是元人。张柔的部下，因为犯了事跑到南宋来的。在宋朝打了三十年仗——从鄂州守到郢州，从郢州退到临安，从临安撤到海上。我打了一辈子败仗——这是我最大的耻辱。\n\n在崖山，我把一千多艘船连在一起，用铁索锁死——想做一个水上堡垒。这个主意来自三国——曹操在赤壁就是这么干的。结局也一样——元军用了火攻。\n\n二月初六那天早晨，海面上起了雾。我看到元军的船从北面压过来——白帆连成一片，像一面墙。张弘范——他也是汉人——当过宋朝的官，后来降了元。他打我们打得很狠——因为他要表忠心。\n\n我的舰队被火攻打散了。铁索锁死的船一艘接一艘地烧起来——火从船头烧到船尾，跳进水里的士兵被船上的火烧死，淹死，被元军的箭射死。海面上漂满了尸体——三万多人——一天之内全没了。\n\n我没有死。我砍断了缆绳，带着十几艘船冲出去了。我不是怕死——我是想留着命。杨太妃还在，赵家的血脉还有可能延续。只要有人在，大宋就没有亡。\n\n我到海陵山——收了残兵，还有几百人。夜里起了大飓风——不是普通的风——是能把船吹上天的那种风。士兵们劝我上岸——我说——上岸干什么？上岸了赵家的人怎么办？\n\n我站在船桅楼上——最高的地方。风把我整个人都吹起来了——我抓住了栏杆，但我没有用力。我想——也许死在海上比死在陆上好。陆地上到处都是元军。海上是干净的。\n\n水进了船。船沉了。我掉进海里——没有挣扎。我喝了海水——跟我在陆地上喝过的酒一样，又咸又苦。\n\n我沉下去的时候，脑子里突然想起一件事——我跑出临安那天，在城门口遇到一个卖烧饼的老头。他说——将军，这城终于还是破了。我说——还会回来的。\n\n我没有回来。"
+]
+},
+{
+"n": "蒲寿庚",
+"i": "泉州富商 · 降元的城主",
+"p": [
+"「《宋史·瀛国公本纪》载：景炎元年十一月，元兵入福建。泉州提举市舶蒲寿庚叛，杀宋宗室及淮兵之在泉者。帝舟迁潮州。」\n\n「我叫蒲寿庚。阿拉伯人的后代，在泉州做了一辈子的生意。泉州是全世界最大的港口——阿拉伯的香料、印度的宝石、南洋的木材，都在泉州上岸。我管泉州市舶司——南宋朝廷让我收关税，我收了二十年。\n\n景炎元年十一月，流亡朝廷的船队到了泉州港外。张世杰派人来跟我说——丞相，皇帝在船上，需要粮食和淡水。\n\n我考虑了三天。\n\n这三天里我想了很多事。第一——流亡朝廷能撑多久？答案：撑不了多久。他们没有地，没有兵，没有钱，只有几条破船和两个小孩。第二——元军什么时候到泉州？答案：很快就到。元军已经在福建了，我听说他们正在往泉州来。第三——如果我帮了流亡朝廷，元军到了泉州我会怎么样？答案：我会死。全家都会死。\n\n我没有开门。我让人在城头上挂上了元军的旗子。\n\n张世杰在城外骂我——骂我是叛徒、走狗、卖国贼。我站在城墙上，没有说话。\n\n说实话——我不在乎他们怎么骂我。我是商人。商人的第一原则是什么？不是讲义气——是活下来。流亡朝廷是注定要亡的——我不可能带着全泉州的人去陪葬。\n\n后来元军到了。我开了城门，把宋朝的宗室——那些跟着朝廷逃到泉州的人——抓起来，交给了元军。三百多人——包括赵家的人——在泉州西门外被处决了。\n\n有人说我残忍。我不残忍。我只是现实。乱世里，谁都想活命。我活了。泉州的百姓也活了。\n\n元朝让我继续当泉州市舶使——我当了十五年，赚了比南宋时期更多的钱。\n\n我老了以后，有时候会想起那天站在城墙上的张世杰。他骂我的时候，眼睛里有一种东西——不是愤怒，是失望。那眼神我一直忘不了。"
+]
+},
+{
+"n": "陈阿海",
+"i": "福建渔民 · 海上偶遇流亡船队",
+"p": [
+"「我叫陈阿海——泉州本地人，打了四十年鱼。我爹打鱼，我爷打鱼，到我这儿还是打鱼。\n\n景炎元年十月，我在海上捕鱼。那天的天气很好——太阳大，海面平静，我撒了两网，收获不错——二十多条黄鱼，还有几条带鱼。\n\n然后我看到了船。不是一艘——是一整片。从北面过来的——白帆、黑帆、破帆，大大小小，至少有几百艘。我打了四十年鱼，没有见过这么多船——比泉州港的船还多。\n\n船队越来越近。我看到了船上的旗子——红底黑字——「宋」。不是元军。是宋朝的船。\n\n一艘小船从船队里开过来，上面站着几个穿盔甲的士兵——破的盔甲，有些地方还露着里面发黑的棉花。一个人喊——老乡——你们这里有没有淡水？\n\n我说——有。附近有个小岛，岛上有泉水。\n\n那个人说——带我们去。\n\n我带他们去了。那个小岛叫赤屿——不大，就是一块石头，但中间有一眼泉水。船队靠过来了——几百艘船围着小岛，像一群围着食盆的鱼。\n\n船上的士兵和官员下来打水。我看到他们的样子——衣服破破烂烂的，脸上全是灰，有的人连鞋都没有。一个老人从最大的那艘船上被人搀下来——他穿着一件官服，但官服已经脏得看不出颜色了。他走到泉水边，蹲下来，用手捧了一捧水，喝了一口。然后他哭了。\n\n我不知道他是谁。后来我才知道——那是大宋的宰相。\n\n他们装完水就走了。船队往南去了。我站在小岛上，看着船队慢慢消失在海平线上。\n\n后来我回到泉州，听说了蒲寿庚降元的事。又过了几年，听到一个消息——南宋的皇帝在崖山被元军打败了，跳海自杀了。\n\n我站在海边，看着南方的海面。我想起那天看到的船队——几百艘破破烂烂的船，上面坐着一个快要灭亡的朝廷。\n\n我打了四十年鱼。那是最后一次在海上看到宋朝的船。"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 流亡朝廷的建立：1276年五月，益王赵昰在福州即位，改元景炎。张世杰为枢密副使、陆秀夫为端明殿学士。流亡政权控制了福建、广东沿海部分区域，鼎盛时拥有船千余艘、兵十余万。\n\n② 泉州叛变：藩商蒲寿庚在1276年十一月降元，关闭泉州港，杀死在泉州的南宋宗室和淮兵。这一事件使流亡朝廷失去了最重要的港口和财源。\n\n③ 端宗之死：1278年四月，赵昰在井澳遭遇飓风落水染病，死于硇洲岛。陆秀夫、张世杰立其弟赵昺为帝，改元祥兴，迁至崖山。\n\n④ 海上流亡的艰苦：流亡朝廷在海上辗转两年，淡水、粮食、药品极度匮乏。据《宋季三朝政要》记载，船队「日食薄粥」，士兵「疲羸不可战」。\n\n【穿越者按】\n流亡海上的两年，是宋王朝最后的喘息。两个小皇帝——一个九岁死，一个六岁死——他们没有享受到任何皇帝应有的生活，只有无边的海和不断的逃命。\n\n但就是这个流亡朝廷，支撑了南宋最后的抵抗意志。陆秀夫在端宗死后说的那句话——「度宗皇帝一子尚在」——是一个王朝最后的倔强。只要还有一个赵家的人活着，大宋的名义就还在。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>

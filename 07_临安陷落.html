@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>崖山前夜 · 临安陷落</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:sans-serif;background:#0f0f0f;color:#d0d0d0;font-size:16px;line-height:1.8}#app{max-width:600px;margin:0 auto;padding:8px 16px 60px}
+#tp{position:sticky;top:0;z-index:10;background:#0f0f0f;padding:10px 0;border-bottom:1px solid #2a2a2a;display:flex;justify-content:space-between;align-items:center}#tp .t{font-size:17px;color:#b8944a;font-weight:bold}#tp .tm{font-size:13px;color:#777}
+#cu{padding:10px 0}#cu h1{font-size:26px;color:#b8944a;text-align:center;letter-spacing:4px;margin-bottom:4px}#cu .sb{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:6px;padding:12px;margin-bottom:12px;font-size:13px;color:#aa9a7a;line-height:1.8}.nr{font-size:15px;color:#aaa;padding:14px;background:#181818;border-left:3px solid #b8944a;border-radius:4px;margin-bottom:12px;white-space:pre-line;line-height:1.9}
+.go{display:block;width:200px;margin:16px auto;padding:12px;background:#b8944a;color:#0f0f0f;text-align:center;border-radius:6px;cursor:pointer;font-size:15px;font-weight:bold;border:none}
+#mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}#mv .sp{background:#181818;border:1px solid #333;border-radius:8px;padding:12px;cursor:pointer;text-align:center}#mv .sp:hover{background:#222;border-color:#b8944a}#mv .sp .sn{font-size:13px;margin-top:3px}#mv .sp .np{font-size:11px;color:#888}#mv .sp .dn{font-size:10px;color:#b8944a;margin-top:2px}
+#sv{display:block}#sv .bk{color:#888;cursor:pointer;margin-bottom:8px;display:inline-block}#sv .hd{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin-bottom:8px}#sv .hd .nm{font-size:15px;color:#b8944a;font-weight:bold}
+.dlg{background:#1e1e1e;border-radius:8px;padding:12px;margin-bottom:8px}.dlg .lb{color:#b8944a;font-weight:bold}.dlg .tx{font-size:15px;line-height:1.9}
+.opt{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:10px;cursor:pointer;margin-bottom:6px;font-size:14px}.opt:hover{background:#242424;border-color:#b8944a}
+#cb{background:#181818;border:1px solid #333;border-radius:8px;padding:10px;margin:10px 0;text-align:center}#cb .ct{color:#b8944a;font-size:15px}#cb .cs{color:#666;font-size:12px}
+#ad{text-align:center;margin:14px 0;padding:10px;background:#1e2e1e;border:1px solid #3a6a3a;border-radius:8px}#ad .t{color:#6aaa6a;font-size:15px;font-weight:bold}#ad .e{display:inline-block;padding:8px 20px;background:#b8944a;color:#0f0f0f;border-radius:6px;cursor:pointer;font-size:13px;font-weight:bold;border:none}
+.fade-in{animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:400px){#mv{grid-template-columns:1fr}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:99;height:36px;background:#1a1a1a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;padding:0 8px;gap:6px}.nav .bk{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}.nav .nm{flex:1;font-size:13px;color:#777;text-align:center}.nav .hm{color:#b8944a;font-size:12px;cursor:pointer;padding:3px 8px;border:1px solid #3a2a1a;border-radius:4px;text-decoration:none}body{padding-top:36px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:16px;white-space:pre-line;line-height:2.0}
+.sp{padding:16px!important;margin-bottom:10px!important}
+.sb{font-size:12px;color:#888;margin-top:6px;line-height:1.6}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:4px}
+
+#mv{margin-bottom:24px}
+.sp{margin-bottom:12px!important;padding:14px 16px!important}
+.sn{font-size:16px;color:#b8944a;font-weight:bold;margin-bottom:6px}
+.sb{font-size:12px;color:#888;line-height:1.6;margin-top:4px}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+
+#mv{display:none}
+.sec-title{font-size:20px;color:#b8944a;font-weight:bold;padding:20px 0 10px 0;margin-top:10px;border-bottom:1px solid #2a2a2a}
+.hb{background:#1a1a1a;border:1px solid #3a2a1a;border-radius:8px;padding:16px;margin-bottom:16px;font-size:14px;color:#aa9a7a;line-height:1.9}
+.nr{font-size:15px;color:#ccc;padding:18px;background:#181818;border-left:4px solid #b8944a;border-radius:4px;margin-bottom:18px;white-space:pre-line;line-height:2.0}
+#sv{margin-top:16px}
+</style></head>
+<body><div id="app"><div class="nav"><a class="bk" href="javascript:history.back()">‹ 返回</a><span class="nm" id="gt">—</span><a class="hm" href="index_崖山前夜.html">目录</a></div><div id="content"></div></div>
+<script>
+var S = [
+{
+"n": "史实总述",
+"i": "",
+"p": [
+"【背景：临安陷落（1276年正月）】\n\n德祐元年（1275年）冬，元军三路大军会师临安城下。自贾似道丁家洲兵败后，南宋已无像样的野战部队。文臣武将纷纷逃窜，城中只剩太皇太后谢道清和一个四岁的皇帝赵㬎。\n\n1276年正月，伯颜率元军主力抵达临安北郊的皋亭山。城中一片混乱——宰相陈宜中连夜逃往温州，大批官员弃职而去。谢道清派监察御史杨应奎携带传国玉玺和降表前往元营，正式乞降。\n\n三月，伯颜入临安，将幼帝赵㬎、太皇太后谢道清以及南宋皇室三千余人押送大都（今北京）。临行前，谢道清在宫门前哭着说了一句话：「荷天子圣恩，不杀臣民。」这句话成了南宋正统王朝的最后一言。\n\n本章通过五个人的视角讲述临安陷落的全过程：谢道清的最后抉择、文天祥赴元营被扣留、陈宜中的逃跑路线、元军统帅伯颜入城前后、以及一个普通临安市民在城破那天的经历。"
+]
+},
+{
+"n": "谢道清",
+"i": "太皇太后 · 临安最后的决策者",
+"p": [
+"「《宋史·后妃传》载：德祐二年正月，元军驻皋亭山。太后遣监察御史杨应奎上传国玺及降表。伯颜受之，遣使召太后与幼帝入大都。太后泣曰：『荷天子圣恩，不杀臣民。』遂行。」\n\n「他们说我是亡国太后。是。我是。\n\n德祐二年正月的那个早晨，我在宫里听到城外传来的号角声。不是宋军的号角——是元军的。他们到了皋亭山，离城只有三十里。宫女们跪在地上哭，小皇帝坐在龙椅上，不知道发生了什么，问我——祖母，外面在吹什么？我说——没什么，有人赶路。\n\n我知道该来的终于来了。从鄂州失守那天起，我就在等这一天。不是等死——是等一个结果。十五年了，从贾似道欺瞒朝廷开始，南宋就一直在走下坡路。我什么都做不了——我只是一个六十多岁的老太太，我连城门都没出过。\n\n陈宜中跑了。他是宰相——他应该留在城里做最后的安排。但他跑了，连夜跑的，连官服都没脱。我坐在大殿里，看着空空的朝堂。那些口口声声「死守临安」的大臣们，一个都不见了。\n\n我让太监把传国玉玺拿来——一块白玉，上面刻着「受命于天，既寿永昌」。这是从秦朝传下来的玉玺，传了一千多年。现在要由我亲手交出去。\n\n杨应奎——监察御史——他接了玉玺。他跪在我面前说——太后，臣去了。我说——你去吧。他说——太后还有什么话要说？我想了想，说——告诉伯颜元帅，请他不要伤害城里的百姓。\n\n我看着杨应奎走出宫门，手里捧着那个玉玺。阳光照在玉玺上，反射出一道光——刺眼的光。我闭上了眼睛。\n\n后来杨应奎回来了。他说伯颜接受了降表，条件是我们必须去大都。小皇帝要去，我也要去。三千多皇室宗亲，全部要走。\n\n出发那天，我站在宫门口，回头看了一眼。我在这里住了五十多年——从十三岁入宫到现在。临安的春天总是很美的，西湖边的柳树绿了，桃花开了。但我看不到了。\n\n我上了马车。车帘放下来的时候，我哭了。不是怕死——是怕这些百姓。他们跪在路边，哭着喊「太后——」。我没有脸看他们。\n\n后来有人告诉我，我在宫门口说的那句「荷天子圣恩，不杀臣民」被记录下来了。如果这句话能让后人对南宋多一分尊重，那就够了。\n\n我死在大都。六十八岁。元朝给我修了一座墓——不是囚禁，是软禁。我死的时候，身边没有一个宋人。"
+]
+},
+{
+"n": "文天祥",
+"i": "右丞相 · 赴元营谈判使",
+"p": [
+"「《宋史·文天祥传》载：德祐二年正月，天祥除右丞相兼枢密使，奉命赴元营议和。天祥抗辞不屈，伯颜怒而留之。后乘间脱归，走温州，益王召之，拜右丞相。」\n\n「我叫文天祥——文天祥的文，文天祥的天，文天祥的祥。江西吉州人。我二十岁中状元——那一年我骑马游街，临安城的百姓都出来看我。他们喊——文状元！文状元！我骑在马上，觉得天下没有我做不成的事。\n\n二十五年后，我穿过同一座城门，去见元军的统帅。我身上穿的是丞相的官服——是太后刚刚封我的右丞相兼枢密使。她知道我不会回来了。\n\n伯颜的军营在皋亭山。我走进他的大帐——他坐在上面，两边站满了蒙古将领和汉人降将。我走进去，没有跪。我当时想——我代表的是宋朝，不能跪。\n\n伯颜说——文丞相，你来了。我说——我来了。他说——你们降了。我说——不是我降的。是太后降的。我反对。他说——那你来这里做什么？我说——来谈条件。\n\n他说——什么条件？我说——第一，元军不入城，不扰民。第二，皇帝称侄不称臣。第三——他打断了我，说——文丞相，你没有资格跟我谈条件。你们的玉玺在我这里。你们的皇帝要跟我走。你——也是我的俘虏。\n\n我说——你要杀就杀。他说——我不杀你。我要你看着宋朝灭亡。\n\n他把我扣在军营里。那天晚上，我坐在帐篷里，写了一首诗。开头两句是：「人生自古谁无死？留取丹心照汗青。」后来我逃出去了——一个元军士兵帮我逃的。他是汉人，以前是宋军的人。他跟我说——文丞相，你是好人，不能死在这里。\n\n我逃到温州，又逃到福州。益王在福州即位，封我为右丞相。我继续抗元——打了好几年，打到最后只剩我一个人。\n\n再后来我在五坡岭被俘，被押到大都。元朝关了我三年——三年里，忽必烈亲自来劝降过。他说——文丞相，你降了，我让你当宰相。我说——我不能降。\n\n至元十九年十二月初九，大都的柴市口。我看了看天空——北方冬天的天空，灰蒙蒙的。我跪下来，面向南方拜了三拜。我对刽子手说——好了。\n\n我死的时候四十七岁。我在衣袋里留了一封信，上面写着：「孔曰成仁，孟曰取义。惟其义尽，所以仁至。读圣贤书，所学何事？而今而后，庶几无愧。」"
+]
+},
+{
+"n": "陈宜中",
+"i": "左丞相 · 夜逃温州",
+"p": [
+"「《宋史·陈宜中传》载：宜中，字与权，温州人。贾似道败后，宜中代似道为左丞相。元军至临安，宜中夜遁，走温州。后从益王入海，崖山之败，宜中走占城，不返。」\n\n「我叫陈宜中。史书上说我夜遁——夜里跑了。是，我跑了。我做了人生中最正确的一个决定。\n\n德祐二年正月初八，我最后一次上朝。太皇太后坐在帘子后面，声音发抖。她说——陈丞相，元军到了皋亭山。你说怎么办？我说——太后，臣有一计。她说——什么计？我说——臣去温州搬救兵。\n\n我说谎了。我知道温州没有救兵。但我要是不这么说，我就得留在临安。留在临安的结果是什么？要么投降，要么死。我不想投降，也不想死。所以我跑了。\n\n那天晚上，我回到家，把值钱的东西装了两个箱子——金条、银锭、地契。我让管家套了一辆马车，从西门出城。守门的士兵拦住了我——丞相，元军已经围城了，你不能出去。我说——我有太后的密旨，出城搬救兵。他信了。\n\n我一路跑到温州。在温州住了几天，听说益王到了福州，我又跑到福州。益王在福州即位——我是前朝的丞相，在新朝也是丞相。我继续当我的官。\n\n后来元军追到了福建。我跟着朝廷上了船——流亡海上。两年——在海上漂了两年。没有陆地，没有淡水，没有粮食。我瘦了四十斤，头发全白了。\n\n崖山之战前一天，我发现岛上有条小船——不是元军的船，是一条商船，准备偷渡去占城（今越南）。我跟船长说——带我走。他说——你是谁？我说——宋朝丞相。他说——丞相不跟皇帝在一起？我说——皇帝有陆秀夫。他不需要我。\n\n我到了占城。后来又去了暹罗（今泰国）。在暹罗住了十几年，娶了一个当地女人，生了三个孩子。我学会了一种当地话，开了一家米铺。\n\n有一天，一个从中国来的商人告诉我——宋朝亡了。我说——我知道。他说——你是陈丞相吧？我说——我不是。你认错人了。他说——我看过你的画像。我说——那画得不像。\n\n他走了以后，我坐在店门口，喝了一壶酒。月亮很大——跟临安的月亮一样大。我想起临安——西湖的画舫、宫门的红墙、朝堂上的争吵。好像上辈子的事一样。\n\n我死在暹罗。八十三岁。埋在异国的土地里。墓碑上没有名字——我怕有人找到我。但我知道，史书上永远写着一笔：「陈宜中，夜遁。」"
+]
+},
+{
+"n": "伯颜",
+"i": "元军统帅 · 临安受降者",
+"p": [
+"「《元史·伯颜传》载：伯颜，蒙古八邻部人。至元十一年拜中书左丞相，总襄阳兵伐宋。德祐二年正月，伯颜率军至临安，宋主㬎上表降。伯颜入城，封府库、收图籍，以宋主北还。」\n\n「我叫伯颜——不是你们汉人写的那个伯颜，是蒙古八邻部的伯颜。我从成吉思汗时代开始打仗，打了四十年的仗。我攻破过无数的城，杀过无数的人。但临安——是唯一一座我没有屠的城。\n\n为什么？不是因为我心软。是因为我接到了一道旨意——忽必烈大汗说：『伯颜，临安城里的百姓不杀，南宋的皇室不杀，宫里的东西不拿。』大汗为什么要下这道旨？因为他在乎的不是一座城——他在乎的是整个天下。屠了临安，江南剩下的城池就不会投降了。留着临安，后面的路就顺了。\n\n德祐二年三月，我骑着马从临安的北门进城。城门是开着的——太后下令开的。街上站满了宋军士兵——不是来打仗的，是来缴械的。他们把兵器堆在路边，堆成了一座小山——刀、矛、弓、箭、盾牌，堆了整整一条街。\n\n我骑着马走在御街上。街两边站满了临安的百姓——他们没有哭，没有喊，只是站着看着我。一个老头站在人群里，穿着一件灰布长衫，满头白发，看着我。我经过他面前的时候，他说了一句话——他说的不是蒙古话，是汉话。他说——将军，这城终于还是破了。\n\n我没有回答他。我不知道该说什么。\n\n我进了皇城。南宋的皇宫——比我想象的小。我见过金朝的皇宫，见过西夏的皇宫，见过大理的皇宫——南宋的皇宫是最小的。但也是最精致的。宫里的每一块砖、每一根柱子、每一幅画——都是几百年的积累。\n\n在集英殿里，我看到了南宋的皇帝——一个四岁的孩子，穿着龙袍，坐在龙椅上。他的祖母——谢太后——坐在旁边的一个凳子上。太监把一个盘子端到我面前——盘子里放着传国玉玺。\n\n我拿起玉玺，看了看。一块白玉，上面积了几百年的灰。我把玉玺放回盘子里，对太后说——太后，请你和皇帝准备一下，三天后出发去大都。她说——好。\n\n她的声音很平静。没有哭，没有闹。我很佩服她。\n\n后来我让人把南宋的档案、书籍、地图全部整理出来，装船运回大都。满满一百多船。大汗要的不是一座空城——他要的是这片土地上的所有东西：历史、文化、制度。\n\n我离开临安的那天，最后回头看了一眼。城墙上已经换上了元军的旗子——白色的，绣着黑色的鹰。风很大，旗子猎猎地响。\n\n我打了四十年的仗。临安是我攻下的最后一座城。"
+]
+},
+{
+"n": "周三",
+"i": "临安市民 · 卖饼为生",
+"p": [
+"「我叫周三——临安人，在御街拐角卖了三十年烧饼。我爹卖烧饼，我爷也卖烧饼，到我这还是卖烧饼。\n\n德祐二年正月，城里的气氛不对了。街上的人越来越少，铺子关得越来越多。我的烧饼摊还在开——不是因为我不怕，是因为我不开摊就没饭吃。\n\n正月十五——元宵节——往年这时候，御街上挂满了花灯，人挤人，走都走不动。今年什么都没有。花灯没有，人也没有。整条街黑漆漆的，只有风在吹。\n\n我去城外打柴的时候，看到了元军的营地。我活了五十三年，没见过这么多帐篷——从皋亭山一直排到天目山，白色的帐篷连成一片，像雪一样覆盖了所有山头。\n\n二月初，消息传开了——太后要降了。有人哭，有人骂，有人开始收拾东西准备跑。我没有跑。跑？跑哪儿去？我祖宗三代都在临安，我出了临安连路都不认识。\n\n三月初，元军进城那天，我站在御街边上。街上站满了人——不是欢迎，也不是抵抗，就是站着。大家都在等一个结果。\n\n元军的统帅——一个蒙古老头，骑着马过来了。他穿着铁甲，头发花白，胡子也是花白的。他走得很慢——像在巡视，不是在占领。经过我面前的时候，我鬼使神差地说了一句——将军，这城终于还是破了。\n\n他看了我一眼，没有说话。他的眼睛里有东西——不是骄傲，不是残忍——是一种我说不上来的东西。像是累。打了太多仗的那种累。\n\n后来南宋的皇帝和太后被送走了。三千多人的队伍，从北门出去的。我站在路边，看到太后坐在马车里——车帘是掀开的，她看着外面，脸上没有什么表情。她看到路边的人群，嘴巴动了动，好像想说什么，但没有说出口。\n\n皇帝——那个四岁的孩子——坐在另一辆马车里。他大概还不知道发生了什么，东张西望的，看着街边的房子和树。他看到了我的烧饼摊——一个木架子，上面放着几个已经凉透了的烧饼。他指了一下，跟他旁边的太监说了句什么。太监摇了摇头。\n\n车队走了以后，整条街陷入了沉默。没有人说话。站了很久——然后有人开始往回走。一个、两个、三个——人群慢慢散开了。\n\n我回到我的烧饼摊，把剩下的几个凉烧饼收起来。旁边卖茶水的刘婶问我——周三，明天还出摊吗？我说——出。她说——还卖给谁？我说——谁吃就卖给谁。\n\n第二天早上，我照常出摊了。街上的人比前一天多了一些——不是元军，是临安人。大家总要吃饭的。\n\n有一个元军士兵走到我的摊前，指了指烧饼。我说——两文钱一个。他听不懂，比划了半天。我给了他一个烧饼，他给了我一块银子——不是铜钱，是一块银子，够买一百个烧饼的。\n\n我收下了。日子还得过。」"
+]
+},
+{
+"n": "章节小结",
+"i": "",
+"p": [
+"【史实对照】\n\n① 临安投降：1276年正月十八日，谢道清派杨应奎赴元营献传国玉玺和降表。伯颜接受投降，条件为南宋皇帝、太后及皇室成员北迁大都。这一事件的完整记录见于《宋史·瀛国公本纪》和《元史·世祖本纪》。\n\n② 文天祥使元营：文天祥以右丞相身份赴元营谈判，因不屈服被伯颜扣留。他在被押送北上的途中逃脱，继续抗元。这段经历在他的《指南录后序》中有详细记载。\n\n③ 陈宜中夜遁：宰相陈宜中在元军兵临城下时弃职逃跑，先逃温州，后随流亡政权至崖山，战前逃往占城。他的行为在当时就受到广泛谴责。\n\n④ 伯颜入临安：伯颜严格执行忽必烈「勿屠城、勿掠民」的命令。元军入城后封存府库，保护宫室，南宋皇宫的建筑、藏书和文物得以保存。这在古代征服战中极为罕见。\n\n⑤ 临安城破时的普通百姓：当时临安人口约一百五十万，是世界最大的城市之一。元军入城后没有发生大规模屠杀，大部分市民的生活在短期混乱后逐渐恢复。\n\n【穿越者按】\n临安陷落标志着南宋正统王朝的终结——三百一十八年的赵宋天下，在1276年的春天画上了句号。但这并不是南宋的彻底结束——南方的流亡政权还将持续三年。\n\n临安陷落没有发生大屠杀，不是元军仁慈，而是忽必烈的政治算计——他要的不是一座废墟，而是一片完整的江山。但正是这种「完整」，让南宋的灭亡显得格外平静——没有轰轰烈烈的最后一战，只有一纸降表、一块玉玺、三千人北上的马车队伍。"
+]
+}
+];
+// === 一次性显示全部内容 ===
+function init(){
+  var h = '';
+  for(var i=0;i<S.length;i++){
+    var s = S[i];
+    // 人物标题分隔
+    h += '<div class="sec-title">' + s.n + '</div>';
+    // 人物简介框（如果有）
+    if(s.i){
+      h += '<div class="hb">' + s.i + '</div>';
+    }
+    // 正文段落
+    var ps = s.p;
+    for(var j=0;j<ps.length;j++){
+      h += '<div class="nr">' + ps[j] + '</div>';
+    }
+  }
+  // 底部返回目录
+  h += '<div style="text-align:center;margin:24px 0;padding:12px"><a href="index_崖山前夜.html" style="color:#555;font-size:13px;text-decoration:none">← 返回目录</a></div>';
+  document.getElementById('content').innerHTML = h;
+}
+init();
+</script>
+</body></html>
